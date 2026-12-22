@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "title": "تحديث جديد لتطبيق NEXORA",
-  "notes": "إضافة ملف د. ولاء عمر (عملي المايكرو)، ورابط قناة تيليجرام، ونظام تنبيه التحديثات.",
-  "downloadUrl": "https://t.me/+HpEfV6hA-nExMDc0",
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "title": "تحديث جديد لتطبيق NEXORA (v1.0.2)",
+  "notes": "• إضافة شارة إجمالي الأسئلة المتاحة أوفلاين (2,285 سؤالًا) ورقم الإصدار في الشاشة الرئيسية.\n• تحسين سرعة الاستجابة وتجربة التنقل بين بنوك العملي والنظري.\n• التحديث بقى من جوه التطبيق: بينزّل النسخة الجديدة ويثبّتها على طول.",
+  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v1.0.2/NEXORA-v1.0.2.apk",
   "force": false
 }
