@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "title": "تحديث جديد لتطبيق NEXORA (v1.0.5)",
-  "notes": "• بنك د. ولاء عمر (عملي الميكروبيولوجي) اتوسّع من 80 لـ 160 سؤال، منها 93 سؤال بالصور.\n• إجمالي الأسئلة المتاحة أوفلاين بقى 2,365 سؤال، وتوزيع الاختيارات A/B/C/D بقى متوازن.\n• تحسينات صغيرة في العرض.",
-  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v1.0.5/NEXORA-v1.0.5.apk",
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "title": "تحديث جديد لتطبيق NEXORA (v1.0.6)",
+  "notes": "• إصلاح شامل لنظام حفظ التقدّم والاستعادة على الأندرويد عبر منتقي ملفات أصلي مع دعم NEXORA-backup.json و NEXORA-progress.json ودمج آمن بدون مسح.\n• تدوير تلقائي لآخر 5 نسخ أوتوسيف وحماية ضد الكتابة الفارغة، وعرض اسم مجلد الحفظ التلقائي الحقيقي.\n• بطاقة استعادة في الشاشة الرئيسية عند عدم وجود تقدّم محفوظ، وإصلاح تنظيف التقدّم القديم.",
+  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v1.0.6/NEXORA-v1.0.6.apk",
   "force": false
 }
