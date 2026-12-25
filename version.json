@@ -1,8 +1,8 @@
 {
-  "versionCode": 138,
-  "versionName": "2.1.0",
+  "versionCode": 140,
+  "versionName": "2.1.2",
   "title": "تحديث جديد لتطبيق NEXORA",
-  "notes": "امتحانك مبقاش بيضيع: لو التطبيق اتقفل وأنت في نص الامتحان، هيسألك تكمّل من حيث وقفت بنفس الأسئلة ونفس الوقت المتبقي. وأزرار الرئيسية التلاتة شغالة، والإيموجي اللي كانت مربعات فاضية بقت أيقونات من التصميم، والبحث بقى أذكى في العربي ومبقاش بيرجّع البنك كله لجملة، ولوحة الأوائل بقت أعدل في التساوي.",
-  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.1.0/NEXORA-v2.1.0.apk",
+  "notes": "الدور الإداري بقى بيتشال فورًا أول ما تسجّل خروج أو تبدّل الحساب، والتطبيق بيرجعك مستخدم عادي على طول.",
+  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.1.2/NEXORA-v2.1.2.apk",
   "force": false
 }
