@@ -1,9 +1,8 @@
 {
-  "versionCode": 70,
-  "versionName": "1.0.69",
-  "title": "تحديث جديد لتطبيق NEXORA (v1.0.69)",
-  "notes": "لوحة الأوائل أصبحت أخف: تُبنى عند فتح الصفحة وتتحدث مرة واحدة كل دقيقة، والعدّاد التنازلي يحدّث نصه فقط بدون إعادة بناء القائمة. زر التحديث ↻ يعمل الآن، وبنوك الإدارة مقسّمة حسب المادة، وقراءة صور الأدمن في لوحة الأوائل أصبحت أخف.",
-  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v1.0.69/NEXORA-v1.0.69.apk",
-  "force": false,
-  "changelog": "لوحة أوائل أخف بلا إعادة رسم مستمرة، زر تحديث يعمل، بنوك الإدارة حسب المادة، وقراءة أخف لصور الأدمن."
+ "versionCode": 78,
+ "versionName": "1.0.77",
+ "title": "تحديث جديد لتطبيق NEXORA",
+ "notes": "لوحة الأوائل تعمل من جديد بعد إصلاح نداء اليوم بين الصفحة والتطبيق، مع حماية من تكرار المشكلة.",
+ "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v1.0.77/NEXORA-v1.0.77.apk",
+ "force": false
 }
