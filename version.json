@@ -1,8 +1,8 @@
 {
- "versionCode": 81,
- "versionName": "1.0.80",
+ "versionCode": 84,
+ "versionName": "1.0.83",
  "title": "تحديث جديد لتطبيق NEXORA",
- "notes": "لوحة الأوائل: بانر كل صف يُقرأ من سجل عام للبانرات مع صورة بديلة فورية وإعادة محاولة، فلا يظهر الصف أسود. تذييل التطبيق يعرض رقم الإصدار الصحيح، وأسماء بنوك الأسئلة لم تعد تُختصر، وأي حساب يفتح التطبيق يرفع بانره تلقائياً.",
- "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v1.0.80/NEXORA-v1.0.80.apk",
+ "notes": "إصلاح البانر: البطاقة تعرض صورتك الحقيقية من ملفك الشخصي، ولم يعد يُستخدم أي رابط قديم. وإصلاح رفع صورة البروفايل للحسابات العادية، ومزامنة الحسابات في لوحة الإدارة.",
+ "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v1.0.83/NEXORA-v1.0.83.apk",
  "force": false
 }
