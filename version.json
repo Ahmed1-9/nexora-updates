@@ -1,8 +1,8 @@
 {
- "versionCode": 86,
- "versionName": "1.0.85",
+ "versionCode": 100,
+ "versionName": "1.0.99",
  "title": "تحديث جديد لتطبيق NEXORA",
- "notes": "إصلاح جذري لعرض بانر الحساب في لوحة الأوائل لكل الحسابات، وسجل التسجيلات الجديد لمتابعة نمو التطبيق، ورفع البانر إلى Cloudinary، وتصغير صورة البروفايل قبل الرفع.",
- "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v1.0.85/NEXORA-v1.0.85.apk",
+ "notes": "بانر الحساب يظهر الآن في صف كل حساب في لوحة الأوائل بنفس القص على كل الشاشات، وإزالة البانر تختفي فورًا، وتحسين عرض البانر المتحرك.",
+ "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v1.0.99/NEXORA-v1.0.99.apk",
  "force": false
 }
