@@ -1,8 +1,8 @@
 {
-  "versionCode": 142,
-  "versionName": "2.1.4",
+  "versionCode": 144,
+  "versionName": "2.1.6",
   "title": "تحديث جديد لتطبيق NEXORA",
-  "notes": "إصلاحات في لوحة الإدارة: حفظ توزيع البنوك بقى أدق وبيرجع القيمة لو الحفظ فشل، وقائمة الموديولات مابتتأثرش بأي تعديل من اللوحة.",
-  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.1.4/NEXORA-v2.1.4.apk",
+  "notes": "صور جديدة لكل موديول ولكل مادة، والسنة والترم بقوا في الإعدادات والمحتوى بيتفلتر على أساسهم، والبانرات رجعت تظهر لكل الحسابات، وإلغاء المشاركة في لوحة الأوائل بقى بيشيل صفّك على طول.",
+  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.1.6/NEXORA-v2.1.6.apk",
   "force": false
 }
