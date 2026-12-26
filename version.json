@@ -1,8 +1,9 @@
 {
-  "versionCode": 153,
-  "versionName": "2.2.5",
+  "versionCode": 154,
+  "versionName": "2.2.6",
   "title": "تحديث جديد لتطبيق NEXORA",
-  "notes": "صفحة المادة بقت فيها تابين نظري وعملي في كل المواد: تدوس على القسم اللي عايزه وتشوف بنوكه وملفاته بس، والقسم الفاضي بيفضل ظاهر ويقولك إنه لسه فاضي. وملفات المذاكرة بقت تحت نفس التابين.",
-  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.2.5/NEXORA-v2.2.5.apk",
-  "force": false
+  "notes": "بيانات ملف بنك الأسئلة المقالية للفسيولوجي بقت مظبوطة (11.5 ميجابايت بدل 4.7)، وسطر الوصف تحت اسم الملف بقى بيظهر على سطرين بدل ما يتقطع بنقط. مفيش أي تغيير في المحتوى أو الأسئلة.",
+  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.2.6/NEXORA-v2.2.6.apk",
+  "force": false,
+  "changelog": "تصحيح حجم ملف الفسيولوجي على الكارت، وعرض وصف الملف على سطرين."
 }
