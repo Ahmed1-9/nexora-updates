@@ -1,8 +1,8 @@
 {
-  "versionCode": 141,
-  "versionName": "2.1.3",
+  "versionCode": 142,
+  "versionName": "2.1.4",
   "title": "تحديث جديد لتطبيق NEXORA",
-  "notes": "موديول Genetics جديد فيه Histology و Biochemistry، وبنوك الإدارة بقت بالترتيب: السنة ثم الترم ثم الموديول، وسجل الامتحانات بقى ظاهر في صفحة التقدم.",
-  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.1.3/NEXORA-v2.1.3.apk",
+  "notes": "إصلاحات في لوحة الإدارة: حفظ توزيع البنوك بقى أدق وبيرجع القيمة لو الحفظ فشل، وقائمة الموديولات مابتتأثرش بأي تعديل من اللوحة.",
+  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.1.4/NEXORA-v2.1.4.apk",
   "force": false
 }
