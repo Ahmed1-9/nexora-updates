@@ -1,8 +1,8 @@
 {
-  "versionCode": 152,
-  "versionName": "2.2.4",
+  "versionCode": 153,
+  "versionName": "2.2.5",
   "title": "تحديث جديد لتطبيق NEXORA",
-  "notes": "تاب نظري/عملي بقى يفضل على القسم اللي انت اخترته، ومش بيرجع لوحده للقسم التاني لو كان فاضي — ولو دخلت المادة من غير ما تختار، بيوريك القسم اللي فيه محتواك.",
-  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.2.4/NEXORA-v2.2.4.apk",
+  "notes": "صفحة المادة بقت فيها تابين نظري وعملي في كل المواد: تدوس على القسم اللي عايزه وتشوف بنوكه وملفاته بس، والقسم الفاضي بيفضل ظاهر ويقولك إنه لسه فاضي. وملفات المذاكرة بقت تحت نفس التابين.",
+  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.2.5/NEXORA-v2.2.5.apk",
   "force": false
 }
