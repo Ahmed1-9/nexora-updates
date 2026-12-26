@@ -1,8 +1,8 @@
 {
-  "versionCode": 145,
-  "versionName": "2.1.7",
+  "versionCode": 146,
+  "versionName": "2.1.8",
   "title": "تحديث جديد لتطبيق NEXORA",
-  "notes": "إصلاح تعديل الموديول من اللوحة بقى بيعدّل نفسه بدل ما يضيف نسخة تانية، وشاشة الحسابات بقت بتوري النسبة صح، ولو مفيش محتوى في سنتك التطبيق بيقولك ويديك زرار تغيّر السنة والترم.",
-  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.1.7/NEXORA-v2.1.7.apk",
+  "notes": "لو كتبت اسم موديول موجود التعديل بيروح على الموديول نفسه بدل ما يضيف واحد تاني، ورسائل لوحة الإدارة بقت تقول السبب لما حاجة ترفض.",
+  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.1.8/NEXORA-v2.1.8.apk",
   "force": false
 }
