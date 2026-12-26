@@ -1,8 +1,8 @@
 {
-  "versionCode": 146,
-  "versionName": "2.1.8",
+  "versionCode": 147,
+  "versionName": "2.1.9",
   "title": "تحديث جديد لتطبيق NEXORA",
-  "notes": "لو كتبت اسم موديول موجود التعديل بيروح على الموديول نفسه بدل ما يضيف واحد تاني، ورسائل لوحة الإدارة بقت تقول السبب لما حاجة ترفض.",
-  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.1.8/NEXORA-v2.1.8.apk",
+  "notes": "تصدير CSV وتقرير التقدم بقوا بيقولوا الحقيقة، ولو الحفظ فشل بيقولك فشل مش تم.",
+  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.1.9/NEXORA-v2.1.9.apk",
   "force": false
 }
