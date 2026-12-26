@@ -1,8 +1,8 @@
 {
-  "versionCode": 149,
-  "versionName": "2.2.1",
+  "versionCode": 152,
+  "versionName": "2.2.4",
   "title": "تحديث جديد لتطبيق NEXORA",
-  "notes": "قسم النظري والعملي بقى ليه تابات فوق صفحة المصادر — تدوس على القسم اللي عايزه وتشوف بنوكه وملفاته بس، من غير ما تخرج وترجع. وملفات المذاكرة بقت بتتنزّل من السيرفر، فبقى ينفع نضيف بنوك جديدة من غير تحديث للتطبيق.",
-  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.2.1/NEXORA-v2.2.1.apk",
+  "notes": "تاب نظري/عملي بقى يفضل على القسم اللي انت اخترته، ومش بيرجع لوحده للقسم التاني لو كان فاضي — ولو دخلت المادة من غير ما تختار، بيوريك القسم اللي فيه محتواك.",
+  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.2.4/NEXORA-v2.2.4.apk",
   "force": false
 }
