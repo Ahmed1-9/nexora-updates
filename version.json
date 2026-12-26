@@ -1,8 +1,8 @@
 {
-  "versionCode": 144,
-  "versionName": "2.1.6",
+  "versionCode": 145,
+  "versionName": "2.1.7",
   "title": "تحديث جديد لتطبيق NEXORA",
-  "notes": "صور جديدة لكل موديول ولكل مادة، والسنة والترم بقوا في الإعدادات والمحتوى بيتفلتر على أساسهم، والبانرات رجعت تظهر لكل الحسابات، وإلغاء المشاركة في لوحة الأوائل بقى بيشيل صفّك على طول.",
-  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.1.6/NEXORA-v2.1.6.apk",
+  "notes": "إصلاح تعديل الموديول من اللوحة بقى بيعدّل نفسه بدل ما يضيف نسخة تانية، وشاشة الحسابات بقت بتوري النسبة صح، ولو مفيش محتوى في سنتك التطبيق بيقولك ويديك زرار تغيّر السنة والترم.",
+  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.1.7/NEXORA-v2.1.7.apk",
   "force": false
 }
