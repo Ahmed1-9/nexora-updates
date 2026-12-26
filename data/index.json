@@ -1,14 +1,14 @@
 {
  "schemaVersion": "1.0.0",
- "generatedAt": "2026-12-24T11:48:38Z",
+ "generatedAt": "2026-12-26T12:53:37Z",
  "generator": "NEXORA question bank index (one entry per subject file)",
  "versioning": "version is bumped whenever that file's content changes; sha256 is over the exact published bytes so a client can verify a download and compare it with its cached copy. Download a file only when its version or sha256 changed.",
  "counts": {
   "subjects": 5,
-  "banks": 26,
-  "questions": 2893,
-  "uniqueQuestions": 1947,
-  "uniqueQuestionsSumOfFiles": 1954,
+  "banks": 27,
+  "questions": 3190,
+  "uniqueQuestions": 2244,
+  "uniqueQuestionsSumOfFiles": 2251,
   "crossSubjectDuplicates": 7
  },
  "full": {
@@ -134,18 +134,19 @@
     "physiology_practical"
    ],
    "path": "data/questions-physiology.json",
-   "version": "1.0.1",
-   "bytes": 1095500,
-   "sha256": "c989442889f0f95ddaa784d2ab40c046a2150028dfb739925ecb91570ec22eb0",
-   "questionCount": 544,
-   "uniqueQuestionCount": 544,
-   "bankCount": 2,
+   "version": "1.0.2",
+   "bytes": 1407505,
+   "sha256": "4b00165e1f1ca25064e9911c13576ed7d685c4874e30d85d868c13510dedfd7c",
+   "questionCount": 841,
+   "uniqueQuestionCount": 841,
+   "bankCount": 3,
    "bankIds": [
     "physio-theo-dept-2026",
-    "physio-theo-dept-2024"
+    "physio-theo-dept-2024",
+    "physio-theo-written-dept-2026"
    ],
    "mcq": 544,
-   "written": 0,
+   "written": 297,
    "withImage": 11,
    "imageCount": 3
   }
