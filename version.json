@@ -1,9 +1,9 @@
 {
-  "versionCode": 163,
-  "versionName": "2.3.5",
+  "versionCode": 166,
+  "versionName": "2.3.8",
   "title": "تحديث جديد لتطبيق NEXORA",
-  "notes": "تنزيل الملفات بقى من جوه التطبيق نفسه، فبيبدأ فورًا بدل ما يقف على 0، ولو السيرفر الأساسي اتأخر بيجرّب سيرفر تاني تلقائيًا.",
-  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.3.5/NEXORA-v2.3.5.apk",
+  "notes": "التطبيق بقى يرفض يسترجع نسخة احتياطية اتقطعت في النص ويقولك ناقص كام حساب، وأرقام صفحة حساب الطالب ما بقتش تاخد أي رقم من بيانات الطالب نفسه.",
+  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.3.8/NEXORA-v2.3.8.apk",
   "force": false,
-  "changelog": "تنزيل الملفات داخل التطبيق مع سيرفر بديل تلقائي."
+  "changelog": "حماية من استرجاع نسخة ناقصة، وضبط مصدر أرقام حساب الطالب."
 }
