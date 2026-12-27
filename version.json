@@ -1,9 +1,9 @@
 {
-  "versionCode": 171,
-  "versionName": "2.3.13",
-  "title": "تحديث جديد لتطبيق NEXORA",
-  "notes": "إصلاح مهم: الاسم المعتمد لحساب ما بقاش يظهر لحساب تاني على نفس الجهاز. ملاحظة: لو كان اسمك معتمد قبل التحديث، أول فتحة بعد التحديث ممكن يظهر اسم جوجل في قائمة الإدارة لحد ما التطبيق يحدّث الاسم تلقائيًا.",
-  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.3.13/NEXORA-v2.3.13.apk",
-  "force": false,
-  "changelog": "ربط الاسم المعتمد بصاحبه، وإصلاح مزامنة لوحة الأوائل."
+  "versionCode": 173,
+  "versionName": "2.3.15",
+  "title": "تحديث لازم لتطبيق NEXORA",
+  "notes": "التحديث ده إلزامي: بيأمّن أرقام لوحة الأوائل وبيضمن إن زر التحميل بيشتغل دايمًا. من غير التحديث، أرقامك في لوحة الأوائل ممكن ما تتحدّثش.",
+  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.3.15/NEXORA-v2.3.15.apk",
+  "force": true,
+  "changelog": "إلزامي: تأمين أرقام لوحة الأوائل، وزر تحديث مضمون."
 }
