@@ -1,9 +1,9 @@
 {
-  "versionCode": 166,
-  "versionName": "2.3.8",
+  "versionCode": 167,
+  "versionName": "2.3.9",
   "title": "تحديث جديد لتطبيق NEXORA",
-  "notes": "التطبيق بقى يرفض يسترجع نسخة احتياطية اتقطعت في النص ويقولك ناقص كام حساب، وأرقام صفحة حساب الطالب ما بقتش تاخد أي رقم من بيانات الطالب نفسه.",
-  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.3.8/NEXORA-v2.3.8.apk",
+  "notes": "البانر اللي مده خلصت بقى يختفي من لوحة الأوائل لوحده، من غير ما حد يعمله حاجة.",
+  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.3.9/NEXORA-v2.3.9.apk",
   "force": false,
-  "changelog": "حماية من استرجاع نسخة ناقصة، وضبط مصدر أرقام حساب الطالب."
+  "changelog": "إخفاء البانر المنتهي من لوحة الأوائل، وتثبيت مدة البانر على السيرفر."
 }
