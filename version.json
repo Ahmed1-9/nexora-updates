@@ -1,9 +1,9 @@
 {
-  "versionCode": 162,
-  "versionName": "2.3.4",
+  "versionCode": 163,
+  "versionName": "2.3.5",
   "title": "تحديث جديد لتطبيق NEXORA",
-  "notes": "موديول الجيناتكس ظهر تاني في قائمة الموديولات، وجواه الكيمياء الحيوية بملفاتها ومذكراتها. والمادة اللي ملهاش محتوى مش هتظهر كزر فاضي.",
-  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.3.4/NEXORA-v2.3.4.apk",
+  "notes": "تنزيل الملفات بقى من جوه التطبيق نفسه، فبيبدأ فورًا بدل ما يقف على 0، ولو السيرفر الأساسي اتأخر بيجرّب سيرفر تاني تلقائيًا.",
+  "downloadUrl": "https://github.com/Ahmed1-9/nexora-updates/releases/download/v2.3.5/NEXORA-v2.3.5.apk",
   "force": false,
-  "changelog": "إظهار موديول الجيناتكس وأي مادة محتواها ملفات، وإخفاء المواد الفارغة."
+  "changelog": "تنزيل الملفات داخل التطبيق مع سيرفر بديل تلقائي."
 }
