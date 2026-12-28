@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-28T16:23:29Z",
+  "generatedAt": "2026-12-28T16:27:14Z",
   "generator": "NEXORA question bank index (one entry per subject file)",
   "versioning": "version is bumped whenever that file's content changes; sha256 is over the exact published bytes so a client can verify a download and compare it with its cached copy. Download a file only when its version or sha256 changed.",
   "counts": {
@@ -155,9 +155,9 @@
         "histology_practical"
       ],
       "path": "data/questions-histology.json",
-      "version": "1.0.5",
-      "bytes": 197844,
-      "sha256": "612a8a38cd246d27a7c315dd97fb450f6c33de338421c9f2a9220b0545c7eeae",
+      "version": "1.0.6",
+      "bytes": 197839,
+      "sha256": "e4fbcfec0a7e98c839e69abdb5a04a18571803de9ee782bb7abbf9aa1819ac9f",
       "questionCount": 96,
       "uniqueQuestionCount": 96,
       "bankCount": 2,
