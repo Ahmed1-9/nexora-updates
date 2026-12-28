@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.0.0",
- "generatedAt": "2026-12-28T14:40:45Z",
+ "generatedAt": "2026-12-28T14:59:00Z",
  "generator": "NEXORA question bank index (one entry per subject file)",
  "versioning": "version is bumped whenever that file's content changes; sha256 is over the exact published bytes so a client can verify a download and compare it with its cached copy. Download a file only when its version or sha256 changed.",
  "counts": {
@@ -132,7 +132,7 @@
     "physiology_practical"
    ],
    "path": "data/questions-physiology.json",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "bytes": 1407505,
    "sha256": "4b00165e1f1ca25064e9911c13576ed7d685c4874e30d85d868c13510dedfd7c",
    "questionCount": 841,
@@ -155,9 +155,9 @@
     "histology_practical"
    ],
    "path": "data/questions-histology.json",
-   "version": "1.0.2",
-   "bytes": 197625,
-   "sha256": "39927cdd7c1e87802a7f6353e262249cf7a440563dca80b75a33eabc03a63eb5",
+   "version": "1.0.3",
+   "bytes": 197641,
+   "sha256": "fae1bece7741b145fec0aa856f52b0af7d4c7036b1df8a0ed29c317e4da1e4ef",
    "questionCount": 96,
    "uniqueQuestionCount": 96,
    "bankCount": 2,
