@@ -13,7 +13,10 @@ def call(url,method='GET',body=None):
     try:
         return json.loads(urllib.request.urlopen(r,timeout=90).read().decode())
     except urllib.error.HTTPError as e:
-        print('HTTP',e.code,e.read().decode()[:800]); raise SystemExit(1)
+        body=e.read().decode()[:800]
+        if e.code==404 and method=='GET':
+            print('doc absent -> creating'); return {}
+        print('HTTP',e.code,body); raise SystemExit(1)
 def dec(v):
     if 'stringValue' in v: return v['stringValue']
     if 'integerValue' in v: return int(v['integerValue'])
