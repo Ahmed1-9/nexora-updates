@@ -233,11 +233,11 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "Outer Membrane: Smooth and permeable to small molecules through protein channels (porins).\nInner Membrane: Folded into cristae to increase surface area for respiratory enzymes and ATP synthase. (.ATP synthase) تصنيع الطاقة\nIntermembrane Space: Contains accumulated hydrogen ions (protons) needed to drive ATP synthesis.",
+         "explanation": "Outer Membrane: Smooth and permeable to small molecules through protein channels (porins).\nInner Membrane: Folded into cristae to increase surface area for respiratory enzymes and ATP synthase.\nIntermembrane Space: Contains accumulated hydrogen ions (protons) needed to drive ATP synthesis.",
          "ar": {
           "q": "ما أهمية تركيب الغشاء المزدوج للميتوكوندريا؟",
           "options": [],
-          "explanation": "الغشاء الخارجي: أملس ومنفذ للجزيئات الصغيرة عبر قنوات بروتينية تُسمّى البورينات (Porins).\nالغشاء الداخلي: مطوي على شكل أعراف (Cristae) لزيادة مساحة السطح لاستيعاب إنزيمات السلسلة التنفسية وإنزيم\nالحيز بين الغشائين: يحتوي على أيونات الهيدروجين (البروتونات) المتراكمة اللازمة لتشغيل عملية تصنيع الـ.ATP\n\nالشرح باللهجة المصرية:\n• الميتوكوندريا محتاجة غشائين عشان تعمل «سدّ كهربائي» يولّد طاقة (ATP): الغشاء الخارجي أملس وبيدخّل الجزيئات الصغيرة بسهولة عن طريق قنوات اسمها.Porins الغشاء الداخلي متني كتير (Cristae) عشان يزوّد مساحة السطح اللي قاعد عليها مصنع الـ ATP، وبين الغشائين بيتحوش أيونات هيدروجين (H⁺) بتركيز عالي فتندفع وتشغّل توربين الـ.ATP synthase\n\nمثال للتبسيط: زي السد العالي بالظبط: بنحوش الميّة (البروتونات) في الحيز بين الغشائين عشان لما تندفع تشغّل التوربينات (ATP synthase) وتولّد كهرباء (ATP)."
+          "explanation": "الغشاء الخارجي: أملس ومنفذ للجزيئات الصغيرة عبر قنوات بروتينية تُسمّى البورينات (Porins).\nالغشاء الداخلي: مطوي على شكل أعراف (Cristae) لزيادة مساحة السطح لاستيعاب إنزيمات السلسلة التنفسية وإنزيم تصنيع الطاقة (ATP synthase).\nالحيز بين الغشائين: يحتوي على أيونات الهيدروجين (البروتونات) المتراكمة اللازمة لتشغيل عملية تصنيع الـ ATP.\n\nالشرح باللهجة المصرية:\n• الميتوكوندريا محتاجة غشائين عشان تعمل «سدّ كهربائي» يولّد طاقة (ATP): الغشاء الخارجي أملس وبيدخّل الجزيئات الصغيرة بسهولة عن طريق قنوات اسمها Porins.\n• الغشاء الداخلي متني كتير (Cristae) عشان يزوّد مساحة السطح اللي قاعد عليها مصنع الـ ATP، وبين الغشائين بيتحوش أيونات هيدروجين (H⁺) بتركيز عالي فتندفع وتشغّل توربين الـ ATP synthase.\n\nمثال للتبسيط: زي السد العالي بالظبط: بنحوش الميّة (البروتونات) في الحيز بين الغشائين عشان لما تندفع تشغّل التوربينات (ATP synthase) وتولّد كهرباء (ATP)."
          },
          "refs": {
           "tags": [
@@ -311,11 +311,11 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "Definition: Digestion and recycling of the cell's own old or damaged organelles.\nMechanism: A membrane wraps around the damaged organelle forming an autophagosome, which fuses with a primary lysosome to digest it. (لهضمه.Primary lysosome)",
+         "explanation": "Definition: Digestion and recycling of the cell's own old or damaged organelles.\nMechanism: A membrane wraps around the damaged organelle forming an autophagosome, which fuses with a primary lysosome to digest it.",
          "ar": {
           "q": "ما هي البلعمة الذاتية (Autophagy)، وكيف تشارك الليسوسومات في هذه العملية؟",
           "options": [],
-          "explanation": "التعريف: هضم وإعادة تدوير العضيات القديمة أو التالفة الخاصة بالخلية نفسها.\nالآلية: يلتف غشاء حول العُضَيّ التالف مُكوِّنًا فجوة بلعمة ذاتية (Autophagosome)، ثم تندمج مع ليسوسوم أولي\n\nالشرح باللهجة المصرية:\n• كلمة Auto يعني «ذاتي» و Phagy يعني «أكل»، فـ Autophagy معناها إن الخلية بتاكل وتعيد تدوير عضياتها العجوزة اللي باظت (زي ميتوكوندريا قديمة) عشان تستفيد من موادها الخام.\n• بتحصل إزاي؟ الخلية تلف العُضَيّ البايظ بغشاء فتعمل كيس اسمه Autophagosome، وبعدين ييجي الليسوسوم الأولي (Primary lysosome) يندمج معاه ويفرّغ إنزيماته ويهضمه.\n\nمثال للتبسيط: زي مصنع إعادة التدوير: المكنة اللي بتبوظ بنفككها ونسيّح حديدها عشان نصنع منه مكن جديد بدل ما تترمي وتزحم المكان."
+          "explanation": "التعريف: هضم وإعادة تدوير العضيات القديمة أو التالفة الخاصة بالخلية نفسها.\nالآلية: يلتف غشاء حول العُضَيّ التالف مُكوِّنًا فجوة بلعمة ذاتية (Autophagosome)، ثم تندمج مع ليسوسوم أولي (Primary lysosome) لهضمه.\n\nالشرح باللهجة المصرية:\n• كلمة Auto يعني «ذاتي» و Phagy يعني «أكل»، فـ Autophagy معناها إن الخلية بتاكل وتعيد تدوير عضياتها العجوزة اللي باظت (زي ميتوكوندريا قديمة) عشان تستفيد من موادها الخام.\n• بتحصل إزاي؟ الخلية تلف العُضَيّ البايظ بغشاء فتعمل كيس اسمه Autophagosome، وبعدين ييجي الليسوسوم الأولي (Primary lysosome) يندمج معاه ويفرّغ إنزيماته ويهضمه.\n\nمثال للتبسيط: زي مصنع إعادة التدوير: المكنة اللي بتبوظ بنفككها ونسيّح حديدها عشان نصنع منه مكن جديد بدل ما تترمي وتزحم المكان."
          },
          "refs": {
           "tags": [
@@ -389,7 +389,7 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "(؟ rER)\nFree Ribosomes: Synthesize proteins for intracellular use inside the cell (e.g., hemoglobin, cytoplasmic enzymes). Attached Ribosomes (on rER): Synthesize proteins for export (secretion), lysosomal enzymes, and membrane proteins.",
+         "explanation": "Free Ribosomes: Synthesize proteins for intracellular use inside the cell (e.g., hemoglobin, cytoplasmic enzymes).\nAttached Ribosomes (on rER): Synthesize proteins for export (secretion), lysosomal enzymes, and membrane proteins.",
          "ar": {
           "q": "اشرح لماذا توجد الريبوسومات حرة في السيتوبلازم ومرتبطة أيضًا بالشبكة الإندوبلازمية الخشنة",
           "options": [],
@@ -445,7 +445,7 @@
          "ar": {
           "q": "اشرح لماذا تحتوي الخملات الدقيقة (Microvilli) على خيوط الأكتين؟",
           "options": [],
-          "explanation": "الدعم التركيبي: قلب من خيوط الأكتين الدقيقة المتوازية يُبقي كل خملة دقيقة منتصبةً وصلبة.\nالتثبيت: يرتكز قلب الأكتين في الشبكة الطرفية (Terminal web) عند قمة الخلية للحفاظ على مساحة سطح الامتصاص.\n\nالشرح باللهجة المصرية:\n• الخملات الدقيقة (Microvilli) عبارة عن صوابع رفيعة جدًا طالعة من قمة الخلية (زي خلايا الأمعاء) عشان تزود مساحة الامتصاص؛ لو كانت فاضية من جوا كانت هتتني وتقع على بعضها!\n• عشان كده جواها «أعمدة» متوازية من خيوط الأكتين تخليها واقفة ومفرودة، والأعمدة دي مغروسة تحت في شبكة.Terminal web تثبيت اسمها\n\nمثال للتبسيط: زي أعمدة الخيمة اللي بتفرد القماش وتثبت في الأرض عشان الخيمة ما تقعش."
+          "explanation": "الدعم التركيبي: قلب من خيوط الأكتين الدقيقة المتوازية يُبقي كل خملة دقيقة منتصبةً وصلبة.\nالتثبيت: يرتكز قلب الأكتين في الشبكة الطرفية (Terminal web) عند قمة الخلية للحفاظ على مساحة سطح الامتصاص.\n\nالشرح باللهجة المصرية:\n• الخملات الدقيقة (Microvilli) عبارة عن صوابع رفيعة جدًا طالعة من قمة الخلية (زي خلايا الأمعاء) عشان تزود مساحة الامتصاص؛ لو كانت فاضية من جوا كانت هتتني وتقع على بعضها!\n• عشان كده جواها «أعمدة» متوازية من خيوط الأكتين تخليها واقفة ومفرودة، والأعمدة دي مغروسة تحت في شبكة Terminal web تثبيت اسمها\n\nمثال للتبسيط: زي أعمدة الخيمة اللي بتفرد القماش وتثبت في الأرض عشان الخيمة ما تقعش."
          },
          "refs": {
           "tags": [
@@ -493,7 +493,7 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "Microfilaments (Actin, 6–8 nm): Cell motility, endocytosis, and core of microvilli. Intermediate Filaments (8–10 nm): Mechanical support, maintain cell shape, and anchor cell junctions. Microtubules (25 nm): Intracellular transport, mitotic spindle in cell division, and core of cilia and flagella.",
+         "explanation": "Microfilaments (Actin, 6–8 nm): Cell motility, endocytosis, and core of microvilli.\nIntermediate Filaments (8–10 nm): Mechanical support, maintain cell shape, and anchor cell junctions.\nMicrotubules (25 nm): Intracellular transport, mitotic spindle in cell division, and core of cilia and flagella.",
          "ar": {
           "q": "صِف مكونات الهيكل الخلوي (Cytoskeleton) ووظيفة كل مكون منها؟",
           "options": [],
@@ -523,7 +523,7 @@
          "ar": {
           "q": "ما هي عديدات الريبوسوم (Polyribosomes)، وما أهميتها في تصنيع البروتين؟",
           "options": [],
-          "explanation": "التعريف: تجمّع أو مجموعة من عدة ريبوسومات مرتبطة معًا بخيط واحد من الـ.mRNA\nالأهمية: تسمح بالتصنيع المتزامن والسريع لعدة نسخ من نفس البروتين في وقت واحد من خيط mRNA واحد.\n\nالشرح باللهجة المصرية:\n• بدل ما ريبوسوم واحد يقرأ شريط الـ mRNA ويطلّع نسخة واحدة من البروتين، بتتجمع كذا ريبوسوم ورا بعض على نفس الشريط (زي خرز السبحة)، فيطلّعوا عشرات النسخ من نفس البروتين في نفس الوقت وبسرعة رهيبة.\n\nمثال للتبسيط: زي خط طباعة عليه 10 مكنات بتطبع نفس الصفحة في نفس اللحظة بدل مكنة واحدة."
+          "explanation": "التعريف: تجمّع أو مجموعة من عدة ريبوسومات مرتبطة معًا بخيط واحد من الـ mRNA.\nالأهمية: تسمح بالتصنيع المتزامن والسريع لعدة نسخ من نفس البروتين في وقت واحد من خيط mRNA واحد.\n\nالشرح باللهجة المصرية:\n• بدل ما ريبوسوم واحد يقرأ شريط الـ mRNA ويطلّع نسخة واحدة من البروتين، بتتجمع كذا ريبوسوم ورا بعض على نفس الشريط (زي خرز السبحة)، فيطلّعوا عشرات النسخ من نفس البروتين في نفس الوقت وبسرعة رهيبة.\n\nمثال للتبسيط: زي خط طباعة عليه 10 مكنات بتطبع نفس الصفحة في نفس اللحظة بدل مكنة واحدة."
          },
          "refs": {
           "tags": [
@@ -545,11 +545,11 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "Basal Body Formation: Centrioles duplicate and migrate to the apical cell surface to become basal bodies. (.bodies\nTemplate for Cilia: The basal body acts as a template to organize and grow the 9+2 microtubule axoneme of the cilium.",
+         "explanation": "Basal Body Formation: Centrioles duplicate and migrate to the apical cell surface to become basal bodies.\nTemplate for Cilia: The basal body acts as a template to organize and grow the 9+2 microtubule axoneme of the cilium.",
          "ar": {
           "q": "اشرح كيف تساهم السنتريولات (Centrioles) في تكوين الأهداب والأسواط؟",
           "options": [],
-          "explanation": "تكوين الأجسام القاعدية: تتضاعف السنتريولات وتهاجر إلى السطح القمّي للخلية لتتحول إلى أجسام قاعدية (Basal\nقالب لنمو الهدب: يعمل الجسم القاعدي كقالب لتنظيم وإنماء محور الأنيبيبات الدقيقة (2+9) الخاص بالهدب.\n\nالشرح باللهجة المصرية:\n• الهدب ما بيطلعش من فراغ؛ لازم له «جذر وقالب» يبني عليه! السنتريولات بتتضاعف وتطلع تقف تحت الغشاء القمّي للخلية وتتحول لـ Basal bodies (أجسام قاعدية)، ومنها تبدأ تنمو أنيبيبات الـ 2+9 بتاعة الهدب أو السوط."
+          "explanation": "تكوين الأجسام القاعدية: تتضاعف السنتريولات وتهاجر إلى السطح القمّي للخلية لتتحول إلى أجسام قاعدية (Basal bodies).\nقالب لنمو الهدب: يعمل الجسم القاعدي كقالب لتنظيم وإنماء محور الأنيبيبات الدقيقة (9+2) الخاص بالهدب.\n\nالشرح باللهجة المصرية:\n• الهدب ما بيطلعش من فراغ؛ لازم له «جذر وقالب» يبني عليه! السنتريولات بتتضاعف وتطلع تقف تحت الغشاء القمّي للخلية وتتحول لـ Basal bodies (أجسام قاعدية)، ومنها تبدأ تنمو أنيبيبات الـ 2+9 بتاعة الهدب أو السوط."
          },
          "refs": {
           "tags": [
@@ -653,7 +653,7 @@
          "ar": {
           "q": "اشرح لماذا يظهر الجليكوجين بشكل ضعيف في المقاطع الهستولوجية الروتينية؟",
           "options": [],
-          "explanation": "الذوبان في الماء: يذوب الجليكوجين في الماء ويُغسل (يزول) أثناء التحضير الروتيني للأنسجة (بسبب المثبّتات المائية).\nإظهاره وصبغه: يتطلب تثبيتًا غير مائي (بالكحول)، ويُصبغ باللون الأحمر الأرجواني (Magenta-red) بصبغة.PAS\n\nالشرح باللهجة المصرية:\n• في التحضير العادي (E&H) بنستخدم سوائل فيها ميّة، والجليكوجين سكر بيدوب في الميّة فيتغسل ويختفي ويسيب مكانه فاضي! عشان نلحقه ونشوفه، لازم نثبّت العينة بالكحول (مش ميّة) ونصبغه بصبغة PAS فيبان لونه أحمر (.Magenta-red) أرجواني"
+          "explanation": "الذوبان في الماء: يذوب الجليكوجين في الماء ويُغسل (يزول) أثناء التحضير الروتيني للأنسجة (بسبب المثبّتات المائية).\nإظهاره وصبغه: يتطلب تثبيتًا غير مائي (بالكحول)، ويُصبغ باللون الأحمر الأرجواني (Magenta-red) بصبغة PAS.\n\nالشرح باللهجة المصرية:\n• في التحضير العادي (E&H) بنستخدم سوائل فيها ميّة، والجليكوجين سكر بيدوب في الميّة فيتغسل ويختفي ويسيب مكانه فاضي! عشان نلحقه ونشوفه، لازم نثبّت العينة بالكحول (مش ميّة) ونصبغه بصبغة PAS.. فيبان لونه أحمر (.Magenta-red) أرجواني"
          },
          "refs": {
           "tags": [
@@ -675,11 +675,11 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "Dissolved by Solvents: Lipids are dissolved and extracted by alcohol and xylene during paraffin embedding.\nDemonstration: Stained on frozen sections using fat-soluble stains (Sudan III, Sudan Black, or Oil Red O). (.Oil Red O، أو Sudan Black",
+         "explanation": "Dissolved by Solvents: Lipids are dissolved and extracted by alcohol and xylene during paraffin embedding.\nDemonstration: Stained on frozen sections using fat-soluble stains (Sudan III, Sudan Black, or Oil Red O).",
          "ar": {
           "q": "اشرح لماذا تظهر قطرات الدهون كفراغات خالية في مقاطع البرافين الروتينية؟",
           "options": [],
-          "explanation": "الذوبان بالمذيبات: تذوب الدهون وتُستخلص بواسطة الكحول والزايلين أثناء عملية الطمر في شمع البرافين.\nإظهارها وصبغها: تُصبغ في المقاطع المجمّدة (Frozen sections) باستخدام صبغات ذائبة في الدهون (مثل Sudan III، أو\n\nالشرح باللهجة المصرية:\n• عشان نحضّر شريحة برافين عادية بنعدّي النسيج على كحول وزايلين (مذيبات دهون)، فبيدوّبوا قطرات الدهون تمامًا فتبان تحت الميكروسكوب فراغ أبيض فاضي!\n• عشان نشوف الدهون على حقيقتها نستخدم مقاطع مجمّدة (Frozen sections) من غير كحول ولا زايلين، ونصبغها.Oil Red O أو Sudan Black أو Sudan III:بصبغات الدهون"
+          "explanation": "الذوبان بالمذيبات: تذوب الدهون وتُستخلص بواسطة الكحول والزايلين أثناء عملية الطمر في شمع البرافين.\nإظهارها وصبغها: تُصبغ في المقاطع المجمّدة (Frozen sections) باستخدام صبغات ذائبة في الدهون (مثل Sudan III، أو Sudan Black، أو Oil Red O).\n\nالشرح باللهجة المصرية:\n• عشان نحضّر شريحة برافين عادية بنعدّي النسيج على كحول وزايلين (مذيبات دهون)، فبيدوّبوا قطرات الدهون تمامًا فتبان تحت الميكروسكوب فراغ أبيض فاضي!\n• عشان نشوف الدهون على حقيقتها نستخدم مقاطع مجمّدة (Frozen sections) من غير كحول ولا زايلين، ونصبغها Oil Red O أو Sudan Black أو Sudan III:بصبغات الدهون"
          },
          "refs": {
           "tags": [
@@ -701,7 +701,7 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "(؟ and-tear pigment\nResidual Bodies: It represents tertiary lysosomes containing indigestible residues of lipid breakdown.\nAging Pigment: Progressively accumulates in cells as they age and undergo repeated cellular stress.",
+         "explanation": "Residual Bodies: It represents tertiary lysosomes containing indigestible residues of lipid breakdown.\nAging Pigment: Progressively accumulates in cells as they age and undergo repeated cellular stress.",
          "ar": {
           "q": "اشرح لماذا تُسمّى صبغة الليبوفيوسين (Lipofuscin) بصبغة «البِلى والتآكل / الشيخوخة» (-Wear",
           "options": [],
@@ -887,7 +887,7 @@
          "ar": {
           "q": "اشرح لماذا يكون الغشاء النووي الخارجي متصلاً ومستمرًا مع الشبكة الإندوبلازمية الخشنة (rER)؟",
           "options": [],
-          "explanation": "غشاء مشترك: يتشارك الغشاء النووي الخارجي في نفس تركيب الـ rER ويكون مرصّعًا بالريبوسومات لتصنيع البروتين.\nالحيز حول النووي: الحيز الموجود بين الغشاءين النوويين متصل ومستمر مباشرةً مع تجويف الـ.rER\n\nالشرح باللهجة المصرية:\n• الـ rER في الحقيقة هي امتداد مباشر للغشاء الخارجي للنواة! نفس التركيب، عليه ريبوسومات، والتجويف بين الغشائين النوويين (Perinuclear space) فاتح مباشرة على تجويف الـ rER عشان البروتينات اللي بتتصنّع تتحرك بانسيابية."
+          "explanation": "غشاء مشترك: يتشارك الغشاء النووي الخارجي في نفس تركيب الـ rER ويكون مرصّعًا بالريبوسومات لتصنيع البروتين.\nالحيز حول النووي: الحيز الموجود بين الغشاءين النوويين متصل ومستمر مباشرةً مع تجويف الـ rER\n\nالشرح باللهجة المصرية:\n• الـ rER في الحقيقة هي امتداد مباشر للغشاء الخارجي للنواة! نفس التركيب، عليه ريبوسومات، والتجويف بين الغشائين النوويين (Perinuclear space) فاتح مباشرة على تجويف الـ rER عشان البروتينات اللي بتتصنّع تتحرك بانسيابية."
          },
          "refs": {
           "tags": [
@@ -1017,7 +1017,7 @@
          "ar": {
           "q": "اشرح أهمية الغلاف النووي (Nuclear Envelope) ومكوناته؟",
           "options": [],
-          "explanation": "الغشاء الخارجي: مغطى بالريبوسومات ومتصل ومستمر مع الـ.rER\nالغشاء الداخلي: مدعوم بالصفيحة النووية (Nuclear lamina) للحفاظ على شكل النواة.\nالحيز حول النووي: فراغ مملوء بسائل ومتصل مباشرةً بتجويف الـ.rER\nالثقوب النووية: فتحات تتحكم في نقل البروتينات والـ RNA ذهابًا وإيابًا بين النواة والسيتوبلازم.\n\nالشرح باللهجة المصرية:\n• الغلاف النووي هو «السور الذكي» حوالين النواة، ومكوّن من 4 أجزاء: غشاء خارجي لازق في الـ rER، وغشاء داخلي مسنود بشبكة بروتينية اسمها Nuclear lamina (عشان النواة ما تكرمش)، وفراغ في النص (Perinuclear space) فاتح على الـ rER، وبوابات أمنية (Nuclear pores) تعدّي الـ RNA والبروتينات بالنظام."
+          "explanation": "الغشاء الخارجي: مغطى بالريبوسومات ومتصل ومستمر مع الـ rER\nالغشاء الداخلي: مدعوم بالصفيحة النووية (Nuclear lamina) للحفاظ على شكل النواة.\nالحيز حول النووي: فراغ مملوء بسائل ومتصل مباشرةً بتجويف الـ rER\nالثقوب النووية: فتحات تتحكم في نقل البروتينات والـ RNA ذهابًا وإيابًا بين النواة والسيتوبلازم.\n\nالشرح باللهجة المصرية:\n• الغلاف النووي هو «السور الذكي» حوالين النواة، ومكوّن من 4 أجزاء: غشاء خارجي لازق في الـ rER، وغشاء داخلي مسنود بشبكة بروتينية اسمها Nuclear lamina (عشان النواة ما تكرمش)، وفراغ في النص (Perinuclear space) فاتح على الـ rER، وبوابات أمنية (Nuclear pores) تعدّي الـ RNA والبروتينات بالنظام."
          },
          "refs": {
           "tags": [
@@ -1112,7 +1112,7 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "(؟ Matrix\nClose Barrier: Epithelial cells must be closely packed and joined by tight junctions to form a continuous protective barrier and prevent fluid leakage.",
+         "explanation": "Close Barrier: Epithelial cells must be closely packed and joined by tight junctions to form a continuous protective barrier and prevent fluid leakage.",
          "ar": {
           "q": "اشرح لماذا يحتوي النسيج الطلائي على كمية قليلة جدًا من المادة خارج الخلوية (Extracellular",
           "options": [],
@@ -1366,7 +1366,7 @@
          "ar": {
           "q": "اشرح لماذا يبدو النسيج الطلائي العمودي المطبّق الكاذب (Pseudostratified) كأنه مطبّق رغم أنه",
           "options": [],
-          "explanation": "بسيط في الحقيقة؟\nالأنوية على مستويات مختلفة: جميع الخلايا ترتكز على الغشاء القاعدي (لذا فهو بسيط)، لكن الخلايا لها أطوال مختلفة وتقع أنويتها على مستويات متباينة؛ والخلايا الطويلة فقط هي التي تصل إلى السطح.\n\nالشرح باللهجة المصرية:\n• ده «خداع بصري» تحت الميكروسكوب! كل الخلايا واقفة على أرضية واحدة (الغشاء القاعدي) يعني هو طبقة واحدة (Simple). بس عشان فيه خلايا قصيرة وخلايا طويلة، أنويتها بتبقى على ارتفاعات مختلفة، فاللي يبص عليها يفتكرها كذا صف فوق بعض!\n\nمثال للتبسيط: زي صورة جماعية لناس واقفين كلهم على نفس الأرض بس فيهم الطويل والقصير؛ لو بصيت على رؤوسهم بس هتفتكرهم واقفين صفوف فوق بعض."
+          "explanation": "الأنوية على مستويات مختلفة: جميع الخلايا ترتكز على الغشاء القاعدي (لذا فهو بسيط)، لكن الخلايا لها أطوال مختلفة وتقع أنويتها على مستويات متباينة؛ والخلايا الطويلة فقط هي التي تصل إلى السطح.\n\nالشرح باللهجة المصرية:\n• ده «خداع بصري» تحت الميكروسكوب! كل الخلايا واقفة على أرضية واحدة (الغشاء القاعدي) يعني هو طبقة واحدة (Simple). بس عشان فيه خلايا قصيرة وخلايا طويلة، أنويتها بتبقى على ارتفاعات مختلفة، فاللي يبص عليها يفتكرها كذا صف فوق بعض!\n\nمثال للتبسيط: زي صورة جماعية لناس واقفين كلهم على نفس الأرض بس فيهم الطويل والقصير؛ لو بصيت على رؤوسهم بس هتفتكرهم واقفين صفوف فوق بعض."
          },
          "refs": {
           "tags": [
@@ -1387,7 +1387,7 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "(؟ Umbrella Cells)\nLarge Protective Dome: Large dome-shaped surface cells that spread out like umbrellas to cover and protect several deeper cells beneath them.",
+         "explanation": "Large Protective Dome: Large dome-shaped surface cells that spread out like umbrellas to cover and protect several deeper cells beneath them.",
          "ar": {
           "q": "اشرح لماذا تُسمّى الخلايا السطحية للنسيج الطلائي الانتقالي (Transitional) بالخلايا المظلية",
           "options": [],
@@ -1462,11 +1462,11 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "Basal Layer (Stratum Basale): Single row of cuboidal or columnar stem cells on basement membrane. Intermediate Layers (Stratum Spinosum & Granulosum): Polyhedral cells linked by desmosomes, and cells with keratohyalin granules. Surface Layer (Stratum Corneum): Flat dead cells filled with tough waterproof keratin, without nuclei (e.g., epidermis of skin).",
+         "explanation": "Basal Layer (Stratum Basale): Single row of cuboidal or columnar stem cells on basement membrane.\nIntermediate Layers (Stratum Spinosum & Granulosum): Polyhedral cells linked by desmosomes, and cells with keratohyalin granules.\nSurface Layer (Stratum Corneum): Flat dead cells filled with tough waterproof keratin, without nuclei (e.g., epidermis of skin).",
          "ar": {
           "q": "صِف تركيب النسيج الطلائي الحرشفي المطبّق المتقرّن (Keratinized Stratified Squamous)؟",
           "options": [],
-          "explanation": "الطبقة القاعدية (Stratum Basale): صف واحد من الخلايا الجذعية المكعبة أو العمودية ترتكز على الغشاء القاعدي.\nالطبقات الوسطى (الشائكة والحبيبية): خلايا متعددة الأضلاع مرتبطة بديسموسومات (Desmosomes)، وخلايا تحتوي على حبيبات الكيراتوهيالين.\nالطبقة السطحية (القرنية Stratum Corneum /): خلايا ميتة مسطحة مملوءة ببروتين الكيراتين القوي المقاوم للماء، بدون أنوية (مثل بشرة الجلد).\n\nالشرح باللهجة المصرية:\n• تخيّل رحلة الخلية في بشرة الجلد من تحت لفوق: بتتولد تحت في الطبقة القاعدية (Basale) كخلية جذعية نشطة، وتطلع للوسط (Granulosum & Spinosum) تمسك في جيرانها بديسموسومات وتملأ نفسها بحبيبات الكيراتوهيالين، لحد ما توصل فوق (Corneum) فتموت وتفقد نواتها وتتحول لقشرة كيراتين ناشفة وعازلة للميّة تحمي الجلد."
+          "explanation": "الطبقة القاعدية (Stratum Basale): صف واحد من الخلايا الجذعية المكعبة أو العمودية ترتكز على الغشاء القاعدي.\nالطبقات الوسطى (الشائكة والحبيبية): خلايا متعددة الأضلاع مرتبطة بديسموسومات (Desmosomes)، وخلايا تحتوي على حبيبات الكيراتوهيالين.\nالطبقة السطحية (Stratum Corneum / القرنية): خلايا ميتة مسطحة مملوءة ببروتين الكيراتين القوي المقاوم للماء، بدون أنوية (مثل بشرة الجلد).\n\nالشرح باللهجة المصرية:\n• تخيّل رحلة الخلية في بشرة الجلد من تحت لفوق: بتتولد تحت في الطبقة القاعدية (Basale) كخلية جذعية نشطة، وتطلع للوسط (Granulosum & Spinosum) تمسك في جيرانها بديسموسومات وتملأ نفسها بحبيبات الكيراتوهيالين، لحد ما توصل فوق (Corneum) فتموت وتفقد نواتها وتتحول لقشرة كيراتين ناشفة وعازلة للميّة تحمي الجلد."
          },
          "refs": {
           "tags": [
@@ -1562,11 +1562,11 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "(Examples) الأمثلة (Mechanism) الآلية (Condition)Mode(Salivary glands, pancreas, Cell remains Secretory granules released Merocrine eccrine sweat glands completely intact by exocytosis)Eccrine(Mammary gland, Loss of apical part; Apical part of cytoplasm is Apocrine apocrine sweat glands cell repairs itself pinched off with secretion Sebaceous glands of skin Cell is completely The entire cell breaks down Holocrine to become the secretion destroyed",
+         "explanation": "| Mode | Mechanism, cell condition and examples |\n| --- | --- |\n| Merocrine (Eccrine) | Secretory granules released by exocytosis; the cell remains completely intact. Salivary glands, pancreas and eccrine sweat glands. |\n| Apocrine | The apical part of the cytoplasm is pinched off with the secretion; the cell loses its apex and then repairs itself. Mammary gland and apocrine sweat glands. |\n| Holocrine | The entire cell breaks down and becomes the secretion itself; the cell is completely destroyed. Sebaceous glands of skin. |",
          "ar": {
           "q": "ناقش تصنيف الغدد القنوية (Exocrine Glands) بناءً على طريقة الإفراز؟",
           "options": [],
-          "explanation": "طريقة الإفراز حالة الخلية (Cell مِيرُوكْرَايْن خروج الحبيبات الإفرازية بالإخراج تبقى الخلية سليمة تمامًا الغدد اللعابية، البنكرياس، الغدد)إِكْرَايْن(الخلوي العرقية الإكراينية أَبُوكْرَايْن ينفصل الجزء القمي من السيتوبلازم فقدان الجزء القمي ثم تُرمّم الغدة الثديية، الغدد العرقية مع الإفراز الخلية نفسها الأبوكراينية هُولُوكْرَايْن الغدد الدهنية في الجلد تتحلل الخلية بالكامل لتصبح هي تُدمَّر الخلية بالكامل الإفراز\n\nالشرح باللهجة المصرية:\n• احفظ التدرّج ده بسهولة: **Merocrine** الخلية «سليمة %100» بتطلع الإفراز بالـ Exocytosis وخلاص (اللعاب والبنكرياس). **Apocrine** (من Apex يعني قمة) الخلية «بتتبرع بقمتها» مع الإفراز وبعدين تصلّح نفسها (الغدة الثديية). **Holocrine** (من Whole يعني كلها) الخلية «بتفجّر نفسها بالكامل» وتتحول هي نفسها للإفراز (الغدد الدهنية في الجلد)."
+          "explanation": "| وجه المقارنة | الآلية وحالة الخلية والأمثلة |\n| --- | --- |\n| ميروكرين (إكراين) | خروج الحبيبات الإفرازية بالإخراج الخلوي؛ وتبقى الخلية سليمة تمامًا. الغدد اللعابية والبنكرياس والغدد العرقية الإكراينية. |\n| أبوكرين | ينفصل الجزء القمي من السيتوبلازم مع الإفراز؛ فتفقد الخلية قمتها ثم تُرمّم نفسها. الغدة الثديية والغدد العرقية الأبوكراينية. |\n| هولوكرين | تتحلل الخلية بالكامل وتصبح هي الإفراز نفسه؛ وتُدمَّر الخلية تمامًا. الغدد الدهنية في الجلد. |\n\nالشرح باللهجة المصرية:\n• احفظ التدرّج ده بسهولة: **Merocrine** الخلية «سليمة %100» بتطلع الإفراز بالـ Exocytosis وخلاص (اللعاب والبنكرياس). **Apocrine** (من Apex يعني قمة) الخلية «بتتبرع بقمتها» مع الإفراز وبعدين تصلّح نفسها (الغدة الثديية). **Holocrine** (من Whole يعني كلها) الخلية «بتفجّر نفسها بالكامل» وتتحول هي نفسها للإفراز (الغدد الدهنية في الجلد)."
          },
          "refs": {
           "tags": [
@@ -1860,7 +1860,7 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "(؟ Dermis)\nResistance from All Directions: Collagen bundles are interwoven randomly in all directions, allowing the skin to resist pulling and stretching forces from any angle.",
+         "explanation": "Resistance from All Directions: Collagen bundles are interwoven randomly in all directions, allowing the skin to resist pulling and stretching forces from any angle.",
          "ar": {
           "q": "اشرح لماذا يوجد النسيج الضام الكثيف غير المنتظم (Dense Irregular CT) في أدمة الجلد",
           "options": [],
@@ -2164,7 +2164,7 @@
          "ar": {
           "q": "اشرح الفروق بين ألياف الكولاجين والألياف الشبكية والألياف المرنة؟",
           "options": [],
-          "explanation": "| وجه المقارنة | ألياف الكولاجين | الألياف الشبكية | الألياف المرنة |\n| --- | --- | --- | --- |\n| التركيب | حزم سميكة مموّجة (كولاجين النوع الأول) | شبكة رقيقة متفرعة (كولاجين النوع الثالث) | ألياف رفيعة مستقيمة متفرعة ومتشابكة (إيلاستين). |\n| الصبغ | وردي بـ H&E وأزرق بصبغة ماسون ثالثية الألوان | غير مرئية بـ H&E وتُصبغ أسود بصبغة الفضة | باهتة بـ H&E وبُني بصبغة الأورسين (Orcein). |\n| الخاصية الفيزيائية | غير مرنة لكنها ذات قوة شد عالية جدًا | هيكل رقيق ومرن داعم | مرنة جدًا تتمدد وتعود لوضعها الأصلي. |\n| الأماكن النموذجية | الأوتار، الأربطة، أدمة الجلد، العظام | الطحال، العقد الليمفاوية، الكبد، نخاع العظم | جدار الشريان الأورطي، الرئتان، الغضروف المرن. |\n\nالشرح باللهجة المصرية:\n• الجدول ده ذهب خالص للامتحان! احفظ صبغاتهم المميزة: الكولاجين (Type I) ← أزرق بـ Masson trichrome ؛ الشبكية (Type III) ← ما بتبانش بـ E&H وبتبان أسود بصبغة الفضة (Silver)؛ والمرنة (Elastin) ← بُني بصبغة.Orcein"
+          "explanation": "| وجه المقارنة | ألياف الكولاجين | الألياف الشبكية | الألياف المرنة |\n| --- | --- | --- | --- |\n| التركيب | حزم سميكة مموّجة (كولاجين النوع الأول) | شبكة رقيقة متفرعة (كولاجين النوع الثالث) | ألياف رفيعة مستقيمة متفرعة ومتشابكة (إيلاستين). |\n| الصبغ | وردي بـ H&E وأزرق بصبغة ماسون ثالثية الألوان | غير مرئية بـ H&E وتُصبغ أسود بصبغة الفضة | باهتة بـ H&E وبُني بصبغة الأورسين (Orcein). |\n| الخاصية الفيزيائية | غير مرنة لكنها ذات قوة شد عالية جدًا | هيكل رقيق ومرن داعم | مرنة جدًا تتمدد وتعود لوضعها الأصلي. |\n| الأماكن النموذجية | الأوتار، الأربطة، أدمة الجلد، العظام | الطحال، العقد الليمفاوية، الكبد، نخاع العظم | جدار الشريان الأورطي، الرئتان، الغضروف المرن. |\n\nالشرح باللهجة المصرية:\n• الجدول ده ذهب خالص للامتحان! احفظ صبغاتهم المميزة: الكولاجين (Type I) ← أزرق بـ Masson trichrome ؛ الشبكية (Type III) ← ما بتبانش بـ E&H وبتبان أسود بصبغة الفضة (Silver)؛ والمرنة (Elastin) ← بُني بصبغة Orcein"
          },
          "refs": {
           "tags": [
@@ -2239,7 +2239,7 @@
          "ar": {
           "q": "صِف مظهر الألياف الشبكية تحت المجهر الضوئي ودورها الوظيفي في الأنسجة؟",
           "options": [],
-          "explanation": "المظهر بالمجهر الضوئي: غير مرئية بصبغة E&H الروتينية؛ وتُصبغ باللون الأسود بصبغة الفضة (ألياف محبة للفضة / Argyrophilic) وبالأرجواني بصبغة.PAS\nالدور الوظيفي: تكوّن شبكة رقيقة (Stroma) تدعم الخلايا في الأعضاء الرخوة مثل الكبد والطحال والعقد الليمفاوية.\n\nالشرح باللهجة المصرية:\n• نقطة امتحان مضمونة: الألياف الشبكية رفيعة جدًا فمبتبانش بـ E&H، بس بتعشق الفضة (Argyrophilic) فتبان خيوط سوداء رقيقة بصبغة Silver، وتبان أحمر أرجواني (Magenta) بصبغة PAS لأن عليها نسبة سكريات عالية."
+          "explanation": "المظهر بالمجهر الضوئي: غير مرئية بصبغة E&H الروتينية؛ وتُصبغ باللون الأسود بصبغة الفضة (ألياف محبة للفضة / Argyrophilic) وبالأرجواني بصبغة PAS\nالدور الوظيفي: تكوّن شبكة رقيقة (Stroma) تدعم الخلايا في الأعضاء الرخوة مثل الكبد والطحال والعقد الليمفاوية.\n\nالشرح باللهجة المصرية:\n• نقطة امتحان مضمونة: الألياف الشبكية رفيعة جدًا فمبتبانش بـ E&H، بس بتعشق الفضة (Argyrophilic) فتبان خيوط سوداء رقيقة بصبغة Silver، وتبان أحمر أرجواني (Magenta) بصبغة PAS لأن عليها نسبة سكريات عالية."
          },
          "refs": {
           "tags": [
