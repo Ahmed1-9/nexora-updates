@@ -155,9 +155,9 @@
         "histology_practical"
       ],
       "path": "data/questions-histology.json",
-      "version": "1.0.6",
-      "bytes": 197839,
-      "sha256": "e4fbcfec0a7e98c839e69abdb5a04a18571803de9ee782bb7abbf9aa1819ac9f",
+      "version": "1.0.7",
+      "bytes": 200718,
+      "sha256": "9259f4978f889a11bd6b2066db15fa4d024ea83abcd927adbc64937bf4d31544",
       "questionCount": 96,
       "uniqueQuestionCount": 96,
       "bankCount": 2,
