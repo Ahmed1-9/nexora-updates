@@ -207,11 +207,11 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "Structure: rough ER (rER) - parallel flattened cisternae; smooth ER (sER) - branching anastomosing tubules.\nSurface: rER - studded with ribosomes on the outer surface; sER - no ribosomes (smooth surface).\nLM staining: rER - intensely basophilic cytoplasm (blue/purple); sER - acidophilic cytoplasm (pink/red).\nMain functions: rER - synthesis of export proteins, lysosomal enzymes and membrane proteins; sER - synthesis of lipids and steroids, drug detoxification in the liver, and Ca2+ storage in muscle.",
+         "explanation": "| Feature | Rough ER (rER) | Smooth ER (sER) |\n| --- | --- | --- |\n| Structure | parallel flattened cisternae | branching anastomosing tubules. |\n| Surface | studded with ribosomes on the outer surface | no ribosomes (smooth surface). |\n| LM staining | intensely basophilic cytoplasm (blue/purple) | acidophilic cytoplasm (pink/red). |\n| Main functions | synthesis of export proteins, lysosomal enzymes and membrane proteins | synthesis of lipids and steroids, drug detoxification in the liver, and Ca2+ storage in muscle. |",
          "ar": {
           "q": "ناقش الفروق التركيبية بين الشبكة الإندوبلازمية الخشنة (rER) والملساء (sER) ووظيفة كل منهما؟",
           "options": [],
-          "explanation": "التركيب: الخشنة - أكياس مسطحة ومتوازية (سيستيرني)؛ الملساء - أنيبيبات متفرعة ومتشابكة مع بعضها.\nالسطح والريبوسومات: الخشنة - مرصّعة بالريبوسومات على سطحها الخارجي؛ الملساء - لا توجد ريبوسومات (سطح أملس).\nالصبغ بالمجهر الضوئي: الخشنة - سيتوبلازم شديد القاعدية (أزرق/بنفسجي)؛ الملساء - سيتوبلازم حامضي (وردي/أحمر).\nالوظائف الأساسية: الخشنة - تصنيع البروتينات المصدّرة وإنزيمات الليسوسوم وبروتينات الغشاء؛ الملساء - تصنيع الدهون والستيرويدات، وإزالة سمية الأدوية بالكبد، وتخزين الكالسيوم بالعضلات.\n\nالشرح باللهجة المصرية:\n• ليه الـ rER لونها أزرق (Basophilic) تحت الميكروسكوب الضوئي؟ عشان عليها ريبوسومات مليانة RNA (حامضي)، والحامضي بيمسك في الصبغة القاعدية (الهيماتوكسيلين الزرقاء)!\n• أما الـ sER معليهاش ريبوسومات فتبان وردي (Acidophilic)، وافتكر وظايفها الـ 3 بكلمة «دواء ودهون وكالسيوم»:\n• تصنيع دهون وهرمونات ستيرويدية، تنقية الأدوية والسموم في الكبد، وتخزين الكالسيوم (²Ca⁺) لانقباض العضلات."
+          "explanation": "| وجه المقارنة | الشبكة الخشنة (rER) | الشبكة الملساء (sER) |\n| --- | --- | --- |\n| التركيب | أكياس مسطحة ومتوازية (سيستيرني) | أنيبيبات متفرعة ومتشابكة مع بعضها. |\n| السطح والريبوسومات | مرصّعة بالريبوسومات على سطحها الخارجي | لا توجد ريبوسومات (سطح أملس). |\n| الصبغ بالمجهر الضوئي | سيتوبلازم شديد القاعدية (أزرق/بنفسجي) | سيتوبلازم حامضي (وردي/أحمر). |\n| الوظائف الأساسية | تصنيع البروتينات المصدّرة وإنزيمات الليسوسوم وبروتينات الغشاء | تصنيع الدهون والستيرويدات، وإزالة سمية الأدوية بالكبد، وتخزين الكالسيوم بالعضلات. |\n\nالشرح باللهجة المصرية:\n• ليه الـ rER لونها أزرق (Basophilic) تحت الميكروسكوب الضوئي؟ عشان عليها ريبوسومات مليانة RNA (حامضي)، والحامضي بيمسك في الصبغة القاعدية (الهيماتوكسيلين الزرقاء)!\n• أما الـ sER معليهاش ريبوسومات فتبان وردي (Acidophilic)، وافتكر وظايفها الـ 3 بكلمة «دواء ودهون وكالسيوم»:\n• تصنيع دهون وهرمونات ستيرويدية، تنقية الأدوية والسموم في الكبد، وتخزين الكالسيوم (²Ca⁺) لانقباض العضلات."
          },
          "refs": {
           "tags": [
@@ -285,11 +285,11 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "Origin: lysosomes - formed by the Golgi apparatus; peroxisomes - formed by self-division of pre-existing peroxisomes.\nInternal pH: lysosomes - acidic (pH about 5.0); peroxisomes - neutral (pH about 7.4).\nMain enzymes: lysosomes - acid hydrolases (e.g. acid phosphatase); peroxisomes - catalase, urate oxidase and amino acid oxidase.\nMain functions: lysosomes - digestion of foreign particles (heterophagy) and old organelles (autophagy); peroxisomes - breakdown of hydrogen peroxide (H2O2 into H2O + O2) and beta-oxidation of fatty acids.",
+         "explanation": "| Feature | Lysosomes | Peroxisomes |\n| --- | --- | --- |\n| Origin | formed by the Golgi apparatus | formed by self-division of pre-existing peroxisomes. |\n| Internal pH | acidic (pH about 5.0) | neutral (pH about 7.4). |\n| Main enzymes | acid hydrolases (e.g. acid phosphatase) | catalase, urate oxidase and amino acid oxidase. |\n| Main functions | digestion of foreign particles (heterophagy) and old organelles (autophagy) | breakdown of hydrogen peroxide (H2O2 into H2O + O2) and beta-oxidation of fatty acids. |",
          "ar": {
           "q": "قارن بين الليسوسومات والبيروكسيسومات من حيث التركيب والوظيفة؟",
           "options": [],
-          "explanation": "المنشأ: الليسوسومات - تتكوّن من جهاز جولجي؛ البيروكسيسومات - تتكوّن بالانقسام الذاتي لبيروكسيسومات موجودة مسبقًا.\nالأس الهيدروجيني الداخلي: الليسوسومات - حامضي (حوالي 5.0)؛ البيروكسيسومات - متعادل (حوالي 7.4).\nالإنزيمات الرئيسية: الليسوسومات - إنزيمات محلّلة حامضية (مثل الفوسفاتيز الحامضي)؛ البيروكسيسومات - إنزيمات مؤكسِدة: الكاتاليز، وأوكسيديز اليورات، وأوكسيديز الأحماض الأمينية.\nالوظائف الرئيسية: الليسوسومات - هضم الأجسام الغريبة (البلعمة الغيرية) والعضيات الهرِمة (البلعمة الذاتية)؛ البيروكسيسومات - تكسير فوق أكسيد الهيدروجين السام إلى ماء وأكسجين، وأكسدة الأحماض الدهنية.\n\nالشرح باللهجة المصرية:\n• الاتنين شبه بعض تحت الميكروسكوب (أكياس غشائية صغيرة) بس شغلهم مختلف تمامًا: الليسوسوم ده «جهاز الهضم والنظافة» (بيطلع من جولجي ووسطه حامضي)، أما البيروكسيسوم فده «وحدة إزالة السموم بالأكسدة» (بينقسم ذاتيًا ووسطه متعادل).\n• أشهر إنزيم في البيروكسيسوم هو الـ Catalase اللي بيكسّر المادة السامة ₂O₂H (ماء الأكسجين) ويحوّلها لميّة وأكسجين (₂O + O₂H) عشان ما تسمّمش الخلية."
+          "explanation": "| وجه المقارنة | الليسوسومات | البيروكسيسومات |\n| --- | --- | --- |\n| المنشأ | تتكوّن من جهاز جولجي | تتكوّن بالانقسام الذاتي لبيروكسيسومات موجودة مسبقًا. |\n| الأس الهيدروجيني الداخلي | حامضي (حوالي 5.0) | متعادل (حوالي 7.4). |\n| الإنزيمات الرئيسية | إنزيمات محلّلة حامضية (مثل الفوسفاتيز الحامضي) | إنزيمات مؤكسِدة: الكاتاليز، وأوكسيديز اليورات، وأوكسيديز الأحماض الأمينية. |\n| الوظائف الرئيسية | هضم الأجسام الغريبة (البلعمة الغيرية) والعضيات الهرِمة (البلعمة الذاتية) | تكسير فوق أكسيد الهيدروجين السام إلى ماء وأكسجين، وأكسدة الأحماض الدهنية. |\n\nالشرح باللهجة المصرية:\n• الاتنين شبه بعض تحت الميكروسكوب (أكياس غشائية صغيرة) بس شغلهم مختلف تمامًا: الليسوسوم ده «جهاز الهضم والنظافة» (بيطلع من جولجي ووسطه حامضي)، أما البيروكسيسوم فده «وحدة إزالة السموم بالأكسدة» (بينقسم ذاتيًا ووسطه متعادل).\n• أشهر إنزيم في البيروكسيسوم هو الـ Catalase اللي بيكسّر المادة السامة ₂O₂H (ماء الأكسجين) ويحوّلها لميّة وأكسجين (₂O + O₂H) عشان ما تسمّمش الخلية."
          },
          "refs": {
           "tags": [
@@ -571,11 +571,11 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "Core cytoskeleton: microvilli - actin microfilaments; cilia - microtubules (9 peripheral doublets + 2 central).\nLength and size: microvilli - short (1-2 micrometre); cilia - long (7-10 micrometre).\nBasal attachment: microvilli - terminal web; cilia - basal body (kinetosome).\nMotility: microvilli - non-motile; cilia - actively motile (rhythmic coordinated beating).\nMain function: microvilli - increase the surface area for absorption; cilia - move fluids and mucus over the cell surface.",
+         "explanation": "| Feature | Microvilli | Cilia |\n| --- | --- | --- |\n| Core cytoskeleton | actin microfilaments | microtubules (9 peripheral doublets + 2 central). |\n| Length and size | short (1-2 micrometre) | long (7-10 micrometre). |\n| Basal attachment | terminal web | basal body (kinetosome). |\n| Motility | non-motile | actively motile (rhythmic coordinated beating). |\n| Main function | increase the surface area for absorption | move fluids and mucus over the cell surface. |",
          "ar": {
           "q": "ما هي الفروق بين الأهداب (Cilia) والخملات الدقيقة (Microvilli)؟",
           "options": [],
-          "explanation": "الهيكل الداخلي: الخملات الدقيقة - خيوط الأكتين الدقيقة؛ الأهداب - أنيبيبات دقيقة (9 أزواج طرفية + 2 مركزيين).\nالطول والحجم: الخملات الدقيقة - قصيرة (1-2 ميكرومتر)؛ الأهداب - طويلة (7-10 ميكرومتر).\nالارتكاز القاعدي: الخملات الدقيقة - الشبكة الطرفية (Terminal web)؛ الأهداب - الجسم القاعدي (Kinetosome).\nالحركة: الخملات الدقيقة - غير متحركة؛ الأهداب - متحركة بنشاط (نبض إيقاعي متناسق).\nالوظيفة الأساسية: الخملات الدقيقة - زيادة مساحة السطح للامتصاص؛ الأهداب - تحريك السوائل والمخاط فوق سطح الخلية.\n\nالشرح باللهجة المصرية:\n• دي من أشهر مقارنات الامتحان: الخملات (Microvilli) قصيرة، ثابتة، جواها أكتين، وشغلتها الامتصاص (زي الأمعاء).\n• أما الأهداب (Cilia) طويلة، بتتحرك، جواها أنيبيبات 2+9 طالعة من Basal body، وشغلتها كنس وتحريك المخاط أو البويضة."
+          "explanation": "| وجه المقارنة | الخملات الدقيقة | الأهداب |\n| --- | --- | --- |\n| الهيكل الداخلي | خيوط الأكتين الدقيقة | أنيبيبات دقيقة (9 أزواج طرفية + 2 مركزيين). |\n| الطول والحجم | قصيرة (1-2 ميكرومتر) | طويلة (7-10 ميكرومتر). |\n| الارتكاز القاعدي | الشبكة الطرفية (Terminal web) | الجسم القاعدي (Kinetosome). |\n| الحركة | غير متحركة | متحركة بنشاط (نبض إيقاعي متناسق). |\n| الوظيفة الأساسية | زيادة مساحة السطح للامتصاص | تحريك السوائل والمخاط فوق سطح الخلية. |\n\nالشرح باللهجة المصرية:\n• دي من أشهر مقارنات الامتحان: الخملات (Microvilli) قصيرة، ثابتة، جواها أكتين، وشغلتها الامتصاص (زي الأمعاء).\n• أما الأهداب (Cilia) طويلة، بتتحرك، جواها أنيبيبات 2+9 طالعة من Basal body، وشغلتها كنس وتحريك المخاط أو البويضة."
          },
          "refs": {
           "tags": [
@@ -805,11 +805,11 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "Source: endogenous pigments - synthesized inside the body by cells; exogenous pigments - originate outside the body (inhaled, ingested or injected).\nExamples: endogenous - melanin, hemosiderin, lipofuscin and bilirubin; exogenous - carbon/coal dust, carotene and tattoo pigments.\nSignificance: endogenous - normal body pigments or breakdown products; exogenous - foreign deposits trapped in tissues.",
+         "explanation": "| Feature | Endogenous | Exogenous |\n| --- | --- | --- |\n| Source | synthesized inside the body by cells | originate outside the body (inhaled, ingested or injected). |\n| Examples | melanin, hemosiderin, lipofuscin and bilirubin | carbon/coal dust, carotene and tattoo pigments. |\n| Significance | normal body pigments or breakdown products | foreign deposits trapped in tissues. |",
          "ar": {
           "q": "قارن بين الصبغات الخارجية (Exogenous) والصبغات الداخلية (Endogenous)؟",
           "options": [],
-          "explanation": "المصدر: الصبغات الداخلية - تُصنّع داخل الجسم بواسطة الخلايا؛ الصبغات الخارجية - تنشأ خارج الجسم (بالاستنشاق أو الأكل أو الحقن).\nالأمثلة: الداخلية - الميلانين، الهيموسيديرين، الليبوفيوسين، البيليروبين؛ الخارجية - غبار الكربون/الفحم، الكاروتين، أصباغ الوشم.\nالأهمية: الداخلية - صبغات طبيعية للجسم أو نواتج تكسير حيوية؛ الخارجية - ترسبات غريبة عالقة داخل الأنسجة.\n\nالشرح باللهجة المصرية:\n• كلمة Exo يعني «خارجي» (جاية من بره الجسم عن طريق النفس زي غبار الفحم، أو الأكل زي الكاروتين، أو الحقن زي التاتو)، وكلمة Endo يعني «داخلي» (الجسم نفسه اللي صانعها زي الميلانين والهيموسيديرين والليبوفيوسين والبيليروبين)."
+          "explanation": "| وجه المقارنة | الصبغات الداخلية | الصبغات الخارجية |\n| --- | --- | --- |\n| المصدر | تُصنّع داخل الجسم بواسطة الخلايا | تنشأ خارج الجسم (بالاستنشاق أو الأكل أو الحقن). |\n| الأمثلة | الميلانين، الهيموسيديرين، الليبوفيوسين، البيليروبين | غبار الكربون/الفحم، الكاروتين، أصباغ الوشم. |\n| الأهمية | صبغات طبيعية للجسم أو نواتج تكسير حيوية | ترسبات غريبة عالقة داخل الأنسجة. |\n\nالشرح باللهجة المصرية:\n• كلمة Exo يعني «خارجي» (جاية من بره الجسم عن طريق النفس زي غبار الفحم، أو الأكل زي الكاروتين، أو الحقن زي التاتو)، وكلمة Endo يعني «داخلي» (الجسم نفسه اللي صانعها زي الميلانين والهيموسيديرين والليبوفيوسين والبيليروبين)."
          },
          "refs": {
           "tags": [
@@ -831,11 +831,11 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "Coiling state: euchromatin - extended, uncoiled DNA threads; heterochromatin - tightly coiled and condensed DNA.\nLM staining: euchromatin - lightly stained / pale (open vesicular nucleus); heterochromatin - deeply basophilic / dark clumps.\nActivity: euchromatin - transcriptionally active (active in RNA synthesis); heterochromatin - inactive (silent DNA).\nCell example: euchromatin - abundant in active cells (e.g. neurons, liver cells); heterochromatin - abundant in resting/inactive cells (e.g. small lymphocyte).",
+         "explanation": "| Feature | Euchromatin | Heterochromatin |\n| --- | --- | --- |\n| Coiling state | extended, uncoiled DNA threads | tightly coiled and condensed DNA. |\n| LM staining | lightly stained / pale (open vesicular nucleus) | deeply basophilic / dark clumps. |\n| Activity | transcriptionally active (active in RNA synthesis) | inactive (silent DNA). |\n| Cell example | abundant in active cells (e.g. neurons, liver cells) | abundant in resting/inactive cells (e.g. small lymphocyte). |",
          "ar": {
           "q": "ما هي الفروق بين الكروماتين الحقيقي (Euchromatin) والكروماتين المتغاير",
           "options": [],
-          "explanation": "حالة الالتفاف: الكروماتين المفرود - خيوط DNA مفرودة وممتدة غير ملتفة؛ الكروماتين المتغاير - خيوط DNA ملتفة بشدة ومتكثفة.\nالصبغ بالمجهر الضوئي: المفرود - صبغ فاتح / باهت (نواة حويصلية مفتوحة)؛ المتغاير - شديد القاعدية / كتل داكنة جدًا.\nالنشاط: المفرود - نشط في النسخ (نشط في تصنيع الـ RNA)؛ المتغاير - غير نشط (DNA صامت).\nمثال خلوي: المفرود - وفير في الخلايا النشطة (الخلايا العصبية وخلايا الكبد)؛ المتغاير - وفير في الخلايا الخاملة/المستريحة (الخلية الليمفاوية الصغيرة).\n\nالشرح باللهجة المصرية:\n• القاعدة الذهبية في النواة: لو الـ DNA مفرود (Euchromatin) يبقى الخلية بتقرأه وتصنّع منه RNA وبروتين ← يعني خلية **نشطة** ونواتها تبان **فاتحة وكبيرة** (Vesicular). ولو الـ DNA مكرمش وملفوف على بعضه (Heterochromatin) يبقى مقفول ومحدش بيقرأه ← خلية **خاملة** ونواتها تبان **غامقة وصغيرة**.\n\nمثال للتبسيط: زي الكتاب المفتوح على المكتب (Euchromatin) بتذاكر منه، والكتاب المقفول والمرصوص في الدولاب (Heterochromatin) ماحدش بيقرأه دلوقتي."
+          "explanation": "| وجه المقارنة | الكروماتين المفرود | الكروماتين المتغاير |\n| --- | --- | --- |\n| حالة الالتفاف | خيوط DNA مفرودة وممتدة غير ملتفة | خيوط DNA ملتفة بشدة ومتكثفة. |\n| الصبغ بالمجهر الضوئي | صبغ فاتح / باهت (نواة حويصلية مفتوحة) | شديد القاعدية / كتل داكنة جدًا. |\n| النشاط | نشط في النسخ (نشط في تصنيع الـ RNA) | غير نشط (DNA صامت). |\n| مثال خلوي | وفير في الخلايا النشطة (الخلايا العصبية وخلايا الكبد) | وفير في الخلايا الخاملة/المستريحة (الخلية الليمفاوية الصغيرة). |\n\nالشرح باللهجة المصرية:\n• القاعدة الذهبية في النواة: لو الـ DNA مفرود (Euchromatin) يبقى الخلية بتقرأه وتصنّع منه RNA وبروتين ← يعني خلية **نشطة** ونواتها تبان **فاتحة وكبيرة** (Vesicular). ولو الـ DNA مكرمش وملفوف على بعضه (Heterochromatin) يبقى مقفول ومحدش بيقرأه ← خلية **خاملة** ونواتها تبان **غامقة وصغيرة**.\n\nمثال للتبسيط: زي الكتاب المفتوح على المكتب (Euchromatin) بتذاكر منه، والكتاب المقفول والمرصوص في الدولاب (Heterochromatin) ماحدش بيقرأه دلوقتي."
          },
          "refs": {
           "tags": [
@@ -1070,7 +1070,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 24"
           ],
@@ -1096,7 +1095,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 24"
           ],
@@ -1122,7 +1120,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 25"
           ],
@@ -1148,7 +1145,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 25"
           ],
@@ -1174,7 +1170,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 25"
           ],
@@ -1200,7 +1195,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 26"
           ],
@@ -1226,7 +1220,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 26"
           ],
@@ -1252,7 +1245,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 27"
           ],
@@ -1278,7 +1270,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 27"
           ],
@@ -1304,7 +1295,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 28"
           ],
@@ -1330,7 +1320,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 28"
           ],
@@ -1356,7 +1345,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 28"
           ],
@@ -1382,7 +1370,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 29"
           ],
@@ -1408,7 +1395,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 29"
           ],
@@ -1434,7 +1420,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 29"
           ],
@@ -1452,15 +1437,14 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "Simple epithelium, simple squamous: alveoli and blood vessels (endothelium) - rapid diffusion and filtration.\nSimple epithelium, simple cuboidal: kidney tubules and thyroid follicles - active secretion and absorption.\nSimple epithelium, simple columnar: intestinal lining and gallbladder - absorption and protection.\nSimple epithelium, pseudostratified: trachea and bronchi - mucociliary clearance and protection.\nStratified epithelium, stratified squamous keratinized: skin epidermis - protection against dehydration and friction.\nStratified epithelium, stratified squamous non-keratinized: oral cavity, esophagus and vagina - protection against friction.\nStratified epithelium, transitional (urothelium): urinary bladder and ureters - distension and barrier to urine.\nStratified epithelium, stratified columnar / cuboidal: conjunctiva and sweat gland ducts - protection and lining of large ducts.",
+         "explanation": "| Type and sub-type | Example sites | Main function |\n| --- | --- | --- |\n| Simple epithelium, simple squamous | alveoli and blood vessels (endothelium) | rapid diffusion and filtration. |\n| Simple epithelium, simple cuboidal | kidney tubules and thyroid follicles | active secretion and absorption. |\n| Simple epithelium, simple columnar | intestinal lining and gallbladder | absorption and protection. |\n| Simple epithelium, pseudostratified | trachea and bronchi | mucociliary clearance and protection. |\n| Stratified epithelium, stratified squamous keratinized | skin epidermis | protection against dehydration and friction. |\n| Stratified epithelium, stratified squamous non-keratinized | oral cavity, esophagus and vagina | protection against friction. |\n| Stratified epithelium, transitional (urothelium) | urinary bladder and ureters | distension and barrier to urine. |\n| Stratified epithelium, stratified columnar / cuboidal | conjunctiva and sweat gland ducts | protection and lining of large ducts. |",
          "ar": {
           "q": "اشرح تصنيف النسيج الطلائي بناءً على عدد طبقات الخلايا وشكلها؟",
           "options": [],
-          "explanation": "طلائي بسيط (طبقة واحدة)، حرشفي بسيط: الحويصلات الهوائية والأوعية الدموية (البطانة) - الانتشار السريع والترشيح.\nطلائي بسيط، مكعب بسيط: أنيبيبات الكلى وحويصلات الغدة الدرقية - الإفراز والامتصاص النشط.\nطلائي بسيط، عمودي بسيط: بطانة الأمعاء والمرارة - الامتصاص والحماية.\nطلائي بسيط، مطبّق كاذب: القصبة الهوائية والشعب الهوائية - التنظيف المخاطي الهدبي والحماية.\nطلائي مطبّق (عدة طبقات)، حرشفي مطبّق متقرّن: بشرة الجلد - الحماية ضد الجفاف والاحتكاك.\nطلائي مطبّق، حرشفي مطبّق غير متقرّن: تجويف الفم والمريء والمهبل - الحماية ضد الاحتكاك.\nطلائي مطبّق، انتقالي (بطانة بولية): المثانة البولية والحالبان - التمدد وحاجز ضد البول.\nطلائي مطبّق، عمودي / مكعب مطبّق: ملتحمة العين وقنوات الغدد العرقية - الحماية وتبطين القنوات الكبيرة.\n\nالشرح باللهجة المصرية:\n• الجدول ده هو «خريطة الشابتر كله»: بنصنف الطلائي حسب حاجتين: عدد الطبقات (Simple صف واحد vs Stratified كذا صف) وشكل الطبقة السطحية (Squamous مسطحة، Cuboidal مكعبة، Columnar عمودية). خُد !Simple تبع الـ Pseudostratified بالك إن الـ"
+          "explanation": "| النوع والنوع الفرعي | أمثلة الأماكن | الوظيفة الرئيسية |\n| --- | --- | --- |\n| طلائي بسيط (طبقة واحدة)، حرشفي بسيط | الحويصلات الهوائية والأوعية الدموية (البطانة) | الانتشار السريع والترشيح. |\n| طلائي بسيط، مكعب بسيط | أنيبيبات الكلى وحويصلات الغدة الدرقية | الإفراز والامتصاص النشط. |\n| طلائي بسيط، عمودي بسيط | بطانة الأمعاء والمرارة | الامتصاص والحماية. |\n| طلائي بسيط، مطبّق كاذب | القصبة الهوائية والشعب الهوائية | التنظيف المخاطي الهدبي والحماية. |\n| طلائي مطبّق (عدة طبقات)، حرشفي مطبّق متقرّن | بشرة الجلد | الحماية ضد الجفاف والاحتكاك. |\n| طلائي مطبّق، حرشفي مطبّق غير متقرّن | تجويف الفم والمريء والمهبل | الحماية ضد الاحتكاك. |\n| طلائي مطبّق، انتقالي (بطانة بولية) | المثانة البولية والحالبان | التمدد وحاجز ضد البول. |\n| طلائي مطبّق، عمودي / مكعب مطبّق | ملتحمة العين وقنوات الغدد العرقية | الحماية وتبطين القنوات الكبيرة. |\n\nالشرح باللهجة المصرية:\n• الجدول ده هو «خريطة الشابتر كله»: بنصنف الطلائي حسب حاجتين: عدد الطبقات (Simple صف واحد vs Stratified كذا صف) وشكل الطبقة السطحية (Squamous مسطحة، Cuboidal مكعبة، Columnar عمودية). خُد !Simple تبع الـ Pseudostratified بالك إن الـ"
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 30"
           ],
@@ -1486,7 +1470,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 32"
           ],
@@ -1512,7 +1495,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 32"
           ],
@@ -1538,7 +1520,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 33"
           ],
@@ -1564,7 +1545,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 33"
           ],
@@ -1590,7 +1570,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 34"
           ],
@@ -1616,7 +1595,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 35"
           ],
@@ -1642,7 +1620,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 35"
           ],
@@ -1668,7 +1645,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 2: Epithelial Tissue",
            "PDF p. 35"
           ],
@@ -1717,7 +1693,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 37"
           ],
@@ -1743,7 +1718,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 37"
           ],
@@ -1769,7 +1743,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 38"
           ],
@@ -1795,7 +1768,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 38"
           ],
@@ -1821,7 +1793,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 38"
           ],
@@ -1847,7 +1818,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 39"
           ],
@@ -1873,7 +1843,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 39"
           ],
@@ -1899,7 +1868,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 39"
           ],
@@ -1925,7 +1893,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 40"
           ],
@@ -1951,7 +1918,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 40"
           ],
@@ -1969,15 +1935,14 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "Origin: fixed cells - arise locally from undifferentiated mesenchymal cells (UMCs); free cells - arise in bone marrow and enter the connective tissue from blood.\nLifespan: fixed - long-lived, stay permanently in the connective tissue; free - short-lived, move into the tissue to perform specific defense tasks.\nExamples: fixed - fibroblasts, fibrocytes, fat cells (adipocytes), pericytes and reticular cells; free - macrophages, mast cells, plasma cells and white blood cells.\nFunction: fixed - synthesis and maintenance of the matrix and fibres; free - immune defense and inflammation.",
+         "explanation": "| Feature | Fixed cells | Free cells |\n| --- | --- | --- |\n| Origin | arise locally from undifferentiated mesenchymal cells (UMCs) | arise in bone marrow and enter the connective tissue from blood. |\n| Lifespan | long-lived, stay permanently in the connective tissue | short-lived, move into the tissue to perform specific defense tasks. |\n| Examples | fibroblasts, fibrocytes, fat cells (adipocytes), pericytes and reticular cells | macrophages, mast cells, plasma cells and white blood cells. |\n| Function | synthesis and maintenance of the matrix and fibres | immune defense and inflammation. |",
          "ar": {
           "q": "اشرح الفروق بين الخلايا الثابتة (Fixed) والخلايا الحرة/المتجولة (Free) في النسيج الضام؟",
           "options": [],
-          "explanation": "المنشأ: الخلايا الثابتة - تنشأ محليًا من الخلايا الميزنشيمية غير المتمايزة (UMCs)؛ الخلايا الحرة - تنشأ في نخاع العظم وتدخل النسيج الضام من الدم.\nالعمر: الثابتة - طويلة العمر وتبقى بشكل دائم في النسيج الضام؛ الحرة - قصيرة العمر وتنتقل للنسيج الضام لأداء مهام دفاعية محددة.\nالأمثلة: الثابتة - الفيبروبلاست، الفيبروسيت، الخلايا الدهنية، البيريسيت، الخلايا الشبكية؛ الحرة - الماكروفاج، الخلايا الصارية، خلايا البلازما، كرات الدم البيضاء.\nالوظيفة: الثابتة - تصنيع وصيانة المادة البينية والألياف؛ الحرة - الدفاع المناعي والالتهاب.\n\nالشرح باللهجة المصرية:\n• فرّق بينهم بسهولة: «الثابتة Resident /» دول سكان العمارة الدائمين (اتولدوا جوا النسيج من UMCs، عمرهم طويل، وشغلتهم بناء وصيانة النسيج). أما «الحرة Wandering /» فدول قوات الشرطة والطوارئ (جايين من نخاع العظم عن طريق الدم، عمرهم قصير، وبيدخلوا عشان المناعة والالتهاب)."
+          "explanation": "| وجه المقارنة | الخلايا الثابتة | الخلايا الحرة |\n| --- | --- | --- |\n| المنشأ | تنشأ محليًا من الخلايا الميزنشيمية غير المتمايزة (UMCs) | تنشأ في نخاع العظم وتدخل النسيج الضام من الدم. |\n| العمر | طويلة العمر وتبقى بشكل دائم في النسيج الضام | قصيرة العمر وتنتقل للنسيج الضام لأداء مهام دفاعية محددة. |\n| الأمثلة | الفيبروبلاست، الفيبروسيت، الخلايا الدهنية، البيريسيت، الخلايا الشبكية | الماكروفاج، الخلايا الصارية، خلايا البلازما، كرات الدم البيضاء. |\n| الوظيفة | تصنيع وصيانة المادة البينية والألياف | الدفاع المناعي والالتهاب. |\n\nالشرح باللهجة المصرية:\n• فرّق بينهم بسهولة: «الثابتة Resident /» دول سكان العمارة الدائمين (اتولدوا جوا النسيج من UMCs، عمرهم طويل، وشغلتهم بناء وصيانة النسيج). أما «الحرة Wandering /» فدول قوات الشرطة والطوارئ (جايين من نخاع العظم عن طريق الدم، عمرهم قصير، وبيدخلوا عشان المناعة والالتهاب)."
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 41"
           ],
@@ -2003,7 +1968,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 41"
           ],
@@ -2021,15 +1985,14 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "Lipid droplet: white fat - one large single lipid droplet (unilocular); brown fat - many small separate lipid droplets (multilocular).\nNucleus: white fat - flat, compressed at the edge of the cell; brown fat - spherical, central or slightly off-center.\nMitochondria and colour: white fat - few mitochondria, white/yellow colour; brown fat - abundant mitochondria, reddish-brown colour.\nMain function: white fat - energy storage, heat insulation and shock absorption; brown fat - heat generation (thermogenesis) in newborns.",
+         "explanation": "| Feature | White fat | Brown fat |\n| --- | --- | --- |\n| Lipid droplet | one large single lipid droplet (unilocular) | many small separate lipid droplets (multilocular). |\n| Nucleus | flat, compressed at the edge of the cell | spherical, central or slightly off-center. |\n| Mitochondria and colour | few mitochondria, white/yellow colour | abundant mitochondria, reddish-brown colour. |\n| Main function | energy storage, heat insulation and shock absorption | heat generation (thermogenesis) in newborns. |",
          "ar": {
           "q": "ما هما نوعا النسيج الدهني، وكيف يختلفان في التركيب؟",
           "options": [],
-          "explanation": "قطرة الدهون: الدهن الأبيض - قطرة دهنية واحدة كبيرة (أحادي الفجوة)؛ الدهن البني - قطرات دهنية صغيرة متعددة ومنفصلة (متعدد الفجوات).\nالنواة: الدهن الأبيض - مسطحة ومضغوطة عند حافة الخلية؛ الدهن البني - كروية، مركزية أو مائلة قليلًا عن المركز.\nالميتوكوندريا واللون: الدهن الأبيض - ميتوكوندريا قليلة، لون أبيض/أصفر؛ الدهن البني - ميتوكوندريا وفيرة جدًا، لون بني محمر.\nالوظيفة الرئيسية: الدهن الأبيض - تخزين الطاقة، العزل الحراري، وامتصاص الصدمات؛ الدهن البني - توليد الحرارة (Thermogenesis) في حديثي الولادة.\n\nالشرح باللهجة المصرية:\n• الدهن الأبيض (Unilocular) عبارة عن بالونة دهن واحدة ضخمة زقّت النواة على الطرف فعملت شكل «الخاتم بفص / Signet-ring»، وشغلته تخزين طاقة وعزل وحماية.\n• أما الدهن البني (Multilocular) فمليان ميتوكوندريا (فيها صبغة السيتوكروم اللي بتدّي اللون البني المحمر) وقطرات دهون صغيرة كتير، وشغلته إنه يشتغل زي «الدفاية» (Thermogenesis) عشان يدفي البيبي المولود جديد!"
+          "explanation": "| وجه المقارنة | الدهن الأبيض | الدهن البني |\n| --- | --- | --- |\n| قطرة الدهون | قطرة دهنية واحدة كبيرة (أحادي الفجوة) | قطرات دهنية صغيرة متعددة ومنفصلة (متعدد الفجوات). |\n| النواة | مسطحة ومضغوطة عند حافة الخلية | كروية، مركزية أو مائلة قليلًا عن المركز. |\n| الميتوكوندريا واللون | ميتوكوندريا قليلة، لون أبيض/أصفر | ميتوكوندريا وفيرة جدًا، لون بني محمر. |\n| الوظيفة الرئيسية | تخزين الطاقة، العزل الحراري، وامتصاص الصدمات | توليد الحرارة (Thermogenesis) في حديثي الولادة. |\n\nالشرح باللهجة المصرية:\n• الدهن الأبيض (Unilocular) عبارة عن بالونة دهن واحدة ضخمة زقّت النواة على الطرف فعملت شكل «الخاتم بفص / Signet-ring»، وشغلته تخزين طاقة وعزل وحماية.\n• أما الدهن البني (Multilocular) فمليان ميتوكوندريا (فيها صبغة السيتوكروم اللي بتدّي اللون البني المحمر) وقطرات دهون صغيرة كتير، وشغلته إنه يشتغل زي «الدفاية» (Thermogenesis) عشان يدفي البيبي المولود جديد!"
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 42"
           ],
@@ -2055,7 +2018,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 42"
           ],
@@ -2073,15 +2035,14 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "Fibres: dense connective tissue - packed with abundant, thick collagen fibres; loose (areolar) CT - few, loosely arranged fibres.\nCells: dense - few cells, predominantly fibrocytes; loose - many diverse cells (fibroblasts, macrophages, mast cells, etc.).\nGround substance: dense - very little ground substance; loose - abundant gel-like ground substance.\nMain function: dense - strong mechanical support and high tensile strength; loose - supports epithelia and carries vessels and nerves.",
+         "explanation": "| Feature | Dense CT | Loose (areolar) CT |\n| --- | --- | --- |\n| Fibres | packed with abundant, thick collagen fibres | few, loosely arranged fibres. |\n| Cells | few cells, predominantly fibrocytes | many diverse cells (fibroblasts, macrophages, mast cells, etc.). |\n| Ground substance | very little ground substance | abundant gel-like ground substance. |\n| Main function | strong mechanical support and high tensile strength | supports epithelia and carries vessels and nerves. |",
          "ar": {
           "q": "كيف يختلف تركيب النسيج الضام الكثيف عن النسيج الضام الرخو (Areolar CT)؟",
           "options": [],
-          "explanation": "الألياف: الضام الكثيف - مكدّس بألياف كولاجين وفيرة وسميكة؛ الضام الرخو - ألياف قليلة ومرتبة بشكل فضفاض.\nالخلايا: الكثيف - خلايا قليلة أغلبها فيبروسيت خاملة؛ الرخو - خلايا كثيرة ومتنوعة (فيبروبلاست، ماكروفاج، صارية، إلخ).\nالمادة الأساسية: الكثيف - مادة أساسية قليلة جدًا؛ الرخو - مادة أساسية وفيرة شبيهة بالجل.\nالوظيفة الرئيسية: الكثيف - دعم ميكانيكي قوي وقوة شد عالية؛ الرخو - يدعم الطلائي ويحمل الأوعية الدموية والأعصاب.\n\nالشرح باللهجة المصرية:\n• احفظ العلاقة العكسية دي: الرخو (Loose) = ألياف قليلة + خلايا ومادة أساسية وأوعية كتير (للتغذية والدفاع تحت الطلائي). الكثيف (Dense) = ألياف كولاجين كتير جدًا + خلايا ومادة أساسية قليلة (للقوة الميكانيكية)."
+          "explanation": "| وجه المقارنة | الضام الكثيف | الضام الرخو |\n| --- | --- | --- |\n| الألياف | مكدّس بألياف كولاجين وفيرة وسميكة | ألياف قليلة ومرتبة بشكل فضفاض. |\n| الخلايا | خلايا قليلة أغلبها فيبروسيت خاملة | خلايا كثيرة ومتنوعة (فيبروبلاست، ماكروفاج، صارية، إلخ). |\n| المادة الأساسية | مادة أساسية قليلة جدًا | مادة أساسية وفيرة شبيهة بالجل. |\n| الوظيفة الرئيسية | دعم ميكانيكي قوي وقوة شد عالية | يدعم الطلائي ويحمل الأوعية الدموية والأعصاب. |\n\nالشرح باللهجة المصرية:\n• احفظ العلاقة العكسية دي: الرخو (Loose) = ألياف قليلة + خلايا ومادة أساسية وأوعية كتير (للتغذية والدفاع تحت الطلائي). الكثيف (Dense) = ألياف كولاجين كتير جدًا + خلايا ومادة أساسية قليلة (للقوة الميكانيكية)."
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 43"
           ],
@@ -2107,7 +2068,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 44"
           ],
@@ -2133,7 +2093,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 45"
           ],
@@ -2159,7 +2118,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 45"
           ],
@@ -2185,7 +2143,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 46"
           ],
@@ -2203,15 +2160,14 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "Structure: collagen - thick, wavy bundles (collagen type I); reticular - thin, delicate branching meshwork (collagen type III); elastic - thin, straight, branching and anastomosing fibres (elastin).\nStaining: collagen - pink with H&E and blue with Masson trichrome; reticular - invisible with H&E, stained black with silver stain; elastic - faint with H&E and brown with Orcein.\nPhysical property: collagen - inflexible but with very high tensile strength; reticular - a delicate, pliable supporting framework; elastic - very elastic, stretches and recoils.\nTypical sites: collagen - tendons, ligaments, skin dermis and bone; reticular - spleen, lymph nodes, liver and bone marrow; elastic - aorta wall, lungs and elastic cartilage.",
+         "explanation": "| Feature | Collagen | Reticular | Elastic |\n| --- | --- | --- | --- |\n| Structure | thick, wavy bundles (collagen type I) | thin, delicate branching meshwork (collagen type III) | thin, straight, branching and anastomosing fibres (elastin). |\n| Staining | pink with H&E and blue with Masson trichrome | invisible with H&E, stained black with silver stain | faint with H&E and brown with Orcein. |\n| Physical property | inflexible but with very high tensile strength | a delicate, pliable supporting framework | very elastic, stretches and recoils. |\n| Typical sites | tendons, ligaments, skin dermis and bone | spleen, lymph nodes, liver and bone marrow | aorta wall, lungs and elastic cartilage. |",
          "ar": {
           "q": "اشرح الفروق بين ألياف الكولاجين والألياف الشبكية والألياف المرنة؟",
           "options": [],
-          "explanation": "التركيب: ألياف الكولاجين - حزم سميكة مموّجة (كولاجين النوع الأول)؛ الألياف الشبكية - شبكة رقيقة متفرعة (كولاجين النوع الثالث)؛ الألياف المرنة - ألياف رفيعة مستقيمة متفرعة ومتشابكة (إيلاستين).\nالصبغ: الكولاجين - وردي بـ H&E وأزرق بصبغة ماسون ثالثية الألوان؛ الشبكية - غير مرئية بـ H&E وتُصبغ أسود بصبغة الفضة؛ المرنة - باهتة بـ H&E وبُني بصبغة الأورسين (Orcein).\nالخاصية الفيزيائية: الكولاجين - غير مرنة لكنها ذات قوة شد عالية جدًا؛ الشبكية - هيكل رقيق ومرن داعم؛ المرنة - مرنة جدًا تتمدد وتعود لوضعها الأصلي.\nالأماكن النموذجية: الكولاجين - الأوتار، الأربطة، أدمة الجلد، العظام؛ الشبكية - الطحال، العقد الليمفاوية، الكبد، نخاع العظم؛ المرنة - جدار الشريان الأورطي، الرئتان، الغضروف المرن.\n\nالشرح باللهجة المصرية:\n• الجدول ده ذهب خالص للامتحان! احفظ صبغاتهم المميزة: الكولاجين (Type I) ← أزرق بـ Masson trichrome ؛ الشبكية (Type III) ← ما بتبانش بـ E&H وبتبان أسود بصبغة الفضة (Silver)؛ والمرنة (Elastin) ← بُني بصبغة.Orcein"
+          "explanation": "| وجه المقارنة | ألياف الكولاجين | الألياف الشبكية | الألياف المرنة |\n| --- | --- | --- | --- |\n| التركيب | حزم سميكة مموّجة (كولاجين النوع الأول) | شبكة رقيقة متفرعة (كولاجين النوع الثالث) | ألياف رفيعة مستقيمة متفرعة ومتشابكة (إيلاستين). |\n| الصبغ | وردي بـ H&E وأزرق بصبغة ماسون ثالثية الألوان | غير مرئية بـ H&E وتُصبغ أسود بصبغة الفضة | باهتة بـ H&E وبُني بصبغة الأورسين (Orcein). |\n| الخاصية الفيزيائية | غير مرنة لكنها ذات قوة شد عالية جدًا | هيكل رقيق ومرن داعم | مرنة جدًا تتمدد وتعود لوضعها الأصلي. |\n| الأماكن النموذجية | الأوتار، الأربطة، أدمة الجلد، العظام | الطحال، العقد الليمفاوية، الكبد، نخاع العظم | جدار الشريان الأورطي، الرئتان، الغضروف المرن. |\n\nالشرح باللهجة المصرية:\n• الجدول ده ذهب خالص للامتحان! احفظ صبغاتهم المميزة: الكولاجين (Type I) ← أزرق بـ Masson trichrome ؛ الشبكية (Type III) ← ما بتبانش بـ E&H وبتبان أسود بصبغة الفضة (Silver)؛ والمرنة (Elastin) ← بُني بصبغة.Orcein"
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 47"
           ],
@@ -2237,7 +2193,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 48"
           ],
@@ -2263,7 +2218,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 48"
           ],
@@ -2289,7 +2243,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 49"
           ],
@@ -2315,7 +2268,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 49"
           ],
@@ -2333,15 +2285,14 @@
           "index": 0,
           "key": ""
          },
-         "explanation": "Fibre arrangement: dense regular - parallel, tightly packed collagen bundles; dense irregular - interwoven bundles running in all directions.\nResistance: dense regular - resists pulling forces in one single direction; dense irregular - resists pulling forces from multiple directions.\nCells: dense regular - rows of flattened fibrocytes squeezed between the fibres; dense irregular - scattered fibroblasts.\nTypical sites: dense regular - tendons and ligaments; dense irregular - dermis of skin and organ capsules.",
+         "explanation": "| Feature | Dense regular | Dense irregular |\n| --- | --- | --- |\n| Fibre arrangement | parallel, tightly packed collagen bundles | interwoven bundles running in all directions. |\n| Resistance | resists pulling forces in one single direction | resists pulling forces from multiple directions. |\n| Cells | rows of flattened fibrocytes squeezed between the fibres | scattered fibroblasts. |\n| Typical sites | tendons and ligaments | dermis of skin and organ capsules. |",
          "ar": {
           "q": "فرّق بين النسيج الضام الكولاجيني الكثيف المنتظم (Dense Regular) وغير المنتظم (Dense",
           "options": [],
-          "explanation": "ترتيب الألياف: الكثيف المنتظم - حزم كولاجين متوازية ومتراصة بإحكام؛ الكثيف غير المنتظم - حزم متشابكة تمتد في جميع الاتجاهات.\nالمقاومة: الكثيف المنتظم - يقاوم قوى الشد في اتجاه واحد فقط؛ الكثيف غير المنتظم - يقاوم قوى الشد من اتجاهات متعددة.\nالخلايا: الكثيف المنتظم - صفوف من خلايا الفيبروسيت المسطحة المحشورة بين الألياف؛ الكثيف غير المنتظم - خلايا فيبروبلاست متناثرة.\nالأماكن النموذجية: الكثيف المنتظم - الأوتار والأربطة؛ الكثيف غير المنتظم - أدمة الجلد ومحافظ الأعضاء.\n\nالشرح باللهجة المصرية:\n• مقارنة سريعة وجميلة جدًا: المنتظم = ألياف متوازية = شد في اتجاه واحد = أوتار وأربطة (وفيبروسيت مبططة في صفوف). غير المنتظم = ألياف متشابكة في كل اتجاه = شد من أي زاوية = أدمة الجلد ومحافظ الأعضاء."
+          "explanation": "| وجه المقارنة | الكثيف المنتظم | الكثيف غير المنتظم |\n| --- | --- | --- |\n| ترتيب الألياف | حزم كولاجين متوازية ومتراصة بإحكام | حزم متشابكة تمتد في جميع الاتجاهات. |\n| المقاومة | يقاوم قوى الشد في اتجاه واحد فقط | يقاوم قوى الشد من اتجاهات متعددة. |\n| الخلايا | صفوف من خلايا الفيبروسيت المسطحة المحشورة بين الألياف | خلايا فيبروبلاست متناثرة. |\n| الأماكن النموذجية | الأوتار والأربطة | أدمة الجلد ومحافظ الأعضاء. |\n\nالشرح باللهجة المصرية:\n• مقارنة سريعة وجميلة جدًا: المنتظم = ألياف متوازية = شد في اتجاه واحد = أوتار وأربطة (وفيبروسيت مبططة في صفوف). غير المنتظم = ألياف متشابكة في كل اتجاه = شد من أي زاوية = أدمة الجلد ومحافظ الأعضاء."
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 50"
           ],
@@ -2367,7 +2318,6 @@
          },
          "refs": {
           "tags": [
-           "Membranous Organelles, Plasma Membrane & Golgi Apparatus",
            "Chapter 3: Connective Tissue",
            "PDF p. 51"
           ],
